@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gold ring: linear #FFD700 → #CA8A04 (border visible via padding) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:angle="270"
+        android:endColor="#CA8A04"
+        android:startColor="#FFD700"
+        android:type="linear" />
+</shape>

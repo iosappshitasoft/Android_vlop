@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "/Users/hts-admin/Downloads/android_alhawanajd/gpuimagefilter/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/hts-admin/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/hts-admin/Downloads/android_alhawanajd/gpuimagefilter/.cxx/Debug/7152123g/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/hts-admin/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/hts-admin/Downloads/android_alhawanajd/gpuimagefilter/.cxx/Debug/7152123g/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "yuv-decoder::@6890427a1f51a3e7e1df": {
+      "artifactName": "yuv-decoder",
+      "abi": "x86",
+      "output": "/Users/hts-admin/Downloads/android_alhawanajd/gpuimagefilter/build/intermediates/cxx/Debug/7152123g/obj/x86/libyuv-decoder.so",
+      "runtimeFiles": []
+    }
+  }
+}

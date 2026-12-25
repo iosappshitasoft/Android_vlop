@@ -1,0 +1,162 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/parentLay"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBlack"
+    android:clickable="true"
+    android:focusable="true">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:id="@+id/contentLay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@+id/appBarLayout"
+            android:layout_width="match_parent"
+            android:background="@color/colorBlack"
+            android:layout_height="wrap_content"
+          >
+            <!-- Toolbar with back icon -->
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                android:background="@color/colorBlack"
+                app:contentInsetStart="0dp"
+                android:layout_marginTop="18dp"
+                app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    >
+
+                    <ImageView
+                        android:id="@+id/btnBack"
+                        android:layout_width="45dp"
+                        android:layout_height="45dp"
+                        android:layout_centerVertical="true"
+                        android:layout_alignParentStart="true"
+                        android:layout_marginStart="12dp"
+                        android:padding="10dp"
+                        android:src="@drawable/back"
+                        android:background="?attr/selectableItemBackgroundBorderless" />
+
+                    <!-- ✨ Centered Title -->
+                    <TextView
+                        android:id="@+id/toolbarTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:text="@string/search"
+                        android:textColor="@android:color/white"
+                        android:textSize="16sp"
+                        android:fontFamily="@font/outfit_semibold"
+                        android:ellipsize="end"
+                        android:maxLines="1" />
+                </RelativeLayout>
+            </androidx.appcompat.widget.Toolbar>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="19dp"
+                android:layout_marginEnd="19dp"
+                android:padding="8dp"
+                android:background="@drawable/bg_card_curve"                >
+
+         <!--       <EditText
+                    android:id="@+id/edtSearch"
+                    style="@style/TextWhiteLight"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_toRightOf="@+id/searchimg"
+                    android:background="@android:color/transparent"
+                    android:fontFamily="@font/outfit_medium"
+                    android:hint="Search sounds"
+                    android:padding="10dp"
+                    android:singleLine="true"
+                    android:textAlignment="viewStart"
+                    android:textColorHint="#8F8F8F"
+                    android:textSize="@dimen/text_normal" />-->
+
+                <EditText
+                    android:id="@+id/edtSearch"
+                    style="@style/TextWhiteLight"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/searchimg"
+                    android:background="@android:color/transparent"
+                    android:fontFamily="@font/outfit_medium"
+                    android:hint="@string/search_sounds"
+                    android:padding="10dp"
+                    android:singleLine="true"
+                    android:textAlignment="viewStart"
+                    android:textColorHint="#8F8F8F"
+                    android:textSize="@dimen/text_normal" />
+
+
+                <ImageView
+                    android:id="@+id/searchimg"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="5dp"
+                    android:src="@drawable/search" />
+
+            </RelativeLayout>
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- TabLayout: horizontal scroll, single-line labels (Users…Photos) -->
+                <com.google.android.material.tabs.TabLayout
+                    android:id="@+id/tabs"
+                    style="@style/MyCustomTabLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@android:color/transparent"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    app:tabContentStart="0dp"
+                    app:tabGravity="start"
+                    app:tabIndicatorColor="@color/colorPrimary1"
+                    app:tabIndicatorFullWidth="false"
+                    app:tabIndicatorGravity="bottom"
+                    app:tabIndicatorHeight="2dp"
+                    app:tabMinWidth="0dp"
+                    app:tabMode="scrollable"
+                    app:tabPaddingEnd="14dp"
+                    app:tabPaddingStart="14dp"
+                    app:tabRippleColor="@android:color/transparent"
+                    app:tabTextColor="@drawable/tab_text_selector" />
+
+                <!-- Stroke line (divider under tab titles) -->
+                <View
+                    android:id="@+id/tabStrokeLine"
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:background="@color/bottomsheet_viewline"
+                    android:layout_marginTop="-1dp" />
+
+            </LinearLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <!-- ViewPager for fragments -->
+        <androidx.viewpager.widget.ViewPager
+            android:id="@+id/fragment_home_viewpager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/colorBlack"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</FrameLayout>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/videoPollLay"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="4dp"
+    android:paddingBottom="12dp"
+    android:visibility="gone"
+    tools:visibility="visible">
+
+    <TextView
+        android:id="@+id/txtPollQuestion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/outfit_medium"
+        android:gravity="start"
+        android:textAlignment="viewStart"
+        android:textColor="#111111"
+        android:textSize="15sp"
+        tools:text="How is it?" />
+
+    <LinearLayout
+        android:id="@+id/pollOptionsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" />
+
+    <TextView
+        android:id="@+id/txtPollVoteCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/outfit_regular"
+        android:textAlignment="viewStart"
+        android:textColor="#8A8A8A"
+        android:textSize="12sp"
+        android:visibility="gone"
+        tools:text="1 vote"
+        tools:visibility="visible" />
+</LinearLayout>

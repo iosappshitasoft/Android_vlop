@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.app.helper.ProfilePageSwipeRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/swipeRefreshLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.app.alhawanajd.profile.NewProfileFragment">
+
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    android:id="@+id/parentLay"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBlack"
+    android:layoutDirection="locale">
+
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorBlack"
+        android:clipChildren="false"
+        android:stateListAnimator="@null"
+        android:fitsSystemWindows="true">
+
+        <com.google.android.material.appbar.CollapsingToolbarLayout
+            android:id="@+id/collapsingToolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:fitsSystemWindows="true"
+            app:statusBarScrim="@color/colorPrimary"
+            app:contentScrim="@android:color/black"
+            app:layout_scrollFlags="scroll|exitUntilCollapsed"
+            app:titleEnabled="false">
+
+            <!-- HEADER: collapses -->
+            <LinearLayout
+                android:id="@+id/full_screen"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:fitsSystemWindows="false"
+                app:layout_collapseMode="none">
+
+                <!-- Top bar (icons) -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/newTopBar"
+                    android:layout_width="match_parent"
+                    android:layout_height="?attr/actionBarSize"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:background="@color/colorBlack">
+
+                    <ImageView
+                        android:id="@+id/btnFindFriends"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:src="@drawable/vlop_edit"
+                        app:tint="@android:color/white"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent" />
+
+                    <ImageView
+                        android:id="@+id/topBarProfileIcon"
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:src="@drawable/img_newfoot"
+                        app:tint="@android:color/white"
+                        app:layout_constraintEnd_toStartOf="@id/shareprofile"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:layout_marginEnd="8dp"
+                        android:padding="3dp"
+                        android:visibility="gone"/>
+
+                    <ImageView
+                        android:id="@+id/playlistAdd"
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:src="@drawable/vlop_edit_new"
+                        android:tint="@android:color/white"
+                        android:tintMode="src_in"
+                        android:contentDescription="@string/name_playlist"
+                        app:layout_constraintEnd_toStartOf="@id/shareprofile"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:layout_marginEnd="8dp"
+                        android:padding="3dp"/>
+
+                    <ImageView
+                        android:id="@+id/shareprofile"
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:src="@drawable/vlop_share"
+                        app:tint="@android:color/white"
+                        app:layout_constraintEnd_toStartOf="@id/more_icon"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:layout_marginEnd="8dp"
+                        android:padding="5dp"/>
+
+                    <ImageView
+                        android:id="@+id/more_icon"
+                        android:layout_width="31dp"
+                        android:layout_height="31dp"
+                        android:src="@drawable/new_menu"
+                        app:tint="@android:color/white"
+                        android:padding="3dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- Profile header content -->
+                <LinearLayout
+                    android:id="@+id/headerContent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center_horizontal"
+                    android:paddingStart="22dp"
+                    android:paddingEnd="22dp"
+                    android:paddingTop="12dp">
+
+                    <FrameLayout
+                        android:id="@+id/imageLay"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:layout_gravity="center_horizontal">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/profileImage"
+                            android:layout_width="80dp"
+                            android:layout_height="80dp"
+                            android:adjustViewBounds="true"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/vlop_logo_home"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.CornerSize50Percent" />
+
+                        <ImageView
+                            android:id="@+id/btnChangePhoto"
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:layout_gravity="bottom|end"
+                            android:layout_margin="2dp"
+                            android:background="@drawable/circle_primary_bg_new"
+                            android:padding="4dp"
+                            android:visibility="gone"
+                            android:src="@drawable/ic_add_white" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:id="@+id/nameLay"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/plusIconName"
+                                android:layout_width="17dp"
+                                android:layout_height="17dp"
+                                android:layout_marginEnd="8dp"
+                                android:src="@drawable/plus_1"
+                                android:visibility="gone" />
+
+                            <TextView
+                                android:id="@+id/txtName"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/outfit_semibold"
+                                android:gravity="center"
+                                android:letterSpacing="-0.025"
+                                android:maxLines="2"
+                                android:text="@string/name"
+                                android:textColor="#FFFFFF"
+                                android:textSize="22sp"
+                                android:textStyle="bold" />
+
+                            <ImageView
+                                android:id="@+id/genderImage"
+                                android:layout_width="14dp"
+                                android:layout_height="14dp"
+                                android:layout_marginStart="6dp"
+                                android:src="@drawable/men" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/txtUserName"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/outfit_regular"
+                            android:gravity="center"
+                            android:letterSpacing="0"
+                            android:text="username"
+                            android:textColor="#94A3B8"
+                            android:textSize="14sp"
+                            android:visibility="visible" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/displayCountLay"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:orientation="horizontal"
+                        android:paddingVertical="0dp"
+                        android:weightSum="4">
+
+                        <LinearLayout
+                            android:id="@+id/followingLay"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/txtFollowingsCount"
+                                android:layout_width="match_parent"
+                                android:layout_height="20dp"
+                                android:fontFamily="@font/outfit_semibold"
+                                android:gravity="center"
+                                android:hint="-"
+                                android:includeFontPadding="false"
+                                android:maxLines="1"
+                                android:textColor="#FFFFFF"
+                                android:textColorHint="@color/bottomsheet_textheading"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:fontFamily="@font/outfit_regular"
+                                android:gravity="center"
+                                android:includeFontPadding="false"
+                                android:maxLines="1"
+                                android:text="@string/followings"
+                                android:textColor="#94A3B8"
+                                android:textSize="11sp" />
+
+                        </LinearLayout>
+
+                        <View
+                            android:layout_width="1dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginHorizontal="5dp"
+                            android:background="@color/colorGrey3"
+                            android:visibility="gone" />
+
+                        <LinearLayout
+                            android:id="@+id/fansLay"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/txtFollowersCount"
+                                android:layout_width="match_parent"
+                                android:layout_height="20dp"
+                                android:fontFamily="@font/outfit_semibold"
+                                android:gravity="center"
+                                android:hint="-"
+                                android:includeFontPadding="false"
+                                android:maxLines="1"
+                                android:textColor="#FFFFFF"
+                                android:textColorHint="@color/bottomsheet_textheading"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:fontFamily="@font/outfit_regular"
+                                android:gravity="center"
+                                android:includeFontPadding="false"
+                                android:maxLines="1"
+                                android:text="@string/followers"
+                                android:textColor="#94A3B8"
+                                android:textSize="11sp" />
+
+                        </LinearLayout>
+
+                        <View
+                            android:id="@+id/divider_views"
+                            android:layout_width="1dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginHorizontal="5dp"
+                            android:background="@color/colorGrey3"
+                            android:visibility="gone" />
+
+                        <LinearLayout
+                            android:id="@+id/heartLay"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/txtHeartCount"
+                                android:layout_width="match_parent"
+                                android:layout_height="20dp"
+                                android:fontFamily="@font/outfit_semibold"
+                                android:gravity="center"
+                                android:hint="-"
+                                android:includeFontPadding="false"
+                                android:maxLines="1"
+                                android:textColor="#FFFFFF"
+                                android:textColorHint="@color/bottomsheet_textheading"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:fontFamily="@font/outfit_regular"
+                                android:gravity="center"
+                                android:includeFontPadding="false"
+                                android:maxLines="1"
+                                android:text="@string/likes"
+                                android:textColor="#94A3B8"
+                                android:textSize="11sp" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/postsLay"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/txtPostsCount"
+                                android:layout_width="match_parent"
+                                android:layout_height="20dp"
+                                android:fontFamily="@font/outfit_semibold"
+                                android:gravity="center"
+                                android:hint="-"
+                                android:includeFontPadding="false"
+                                android:maxLines="1"
+                                android:textColor="#FFFFFF"
+                                android:textColorHint="@color/bottomsheet_textheading"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:fontFamily="@font/outfit_regular"
+                                android:gravity="center"
+                                android:includeFontPadding="false"
+                                android:maxLines="1"
+                                android:text="@string/posts"
+                                android:textColor="#94A3B8"
+                                android:textSize="11sp" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/editLay"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/bg_purple_fill"
+                        android:fontFamily="@font/outfit_semibold"
+                        android:gravity="center"
+                        android:letterSpacing="0.024"
+                        android:text="@string/edit"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <!-- Add bio button -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="14dp"
+                        android:layout_marginBottom="10dp">
+
+
+                        <ImageView
+                            android:id="@+id/plusAddBioIcon"
+                            android:layout_width="17dp"
+                            android:layout_height="17dp"
+                            android:visibility="gone"
+                            android:layout_marginStart="7dp"
+                            android:layout_marginEnd="7dp"
+                            android:src="@drawable/plus_1" />
+
+                        <TextView
+                            android:id="@+id/addBioButton"
+                            style="@style/OutfitRegularForHeadingWhiteSize16"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/outfit_medium"
+                            android:text="@string/enter_add_bio"
+                            android:layout_gravity="center"
+                            android:gravity="center"
+                            android:visibility="gone"
+                            android:textAlignment="center"
+                            android:textSize="@dimen/text_medium"
+                            />
+
+                        <ImageView
+                            android:id="@+id/addBioHeart"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginEnd="7dp"
+                            android:visibility="gone"
+                            android:tint="@color/colorPrimary"
+                            android:src="@drawable/heart_active" />
+
+                        <TextView
+                            android:id="@+id/userBio"
+                            android:textColor="#94A3B8"
+                            android:textSize="13sp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/outfit_regular"
+                            android:gravity="center"
+                            android:text="@string/enter_add_bio"
+                            android:textAlignment="center" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:visibility="gone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start|center"
+                        android:orientation="horizontal"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp"
+                        android:paddingTop="6dp"
+                        android:paddingBottom="6dp"
+                        android:layout_marginTop="10dp">
+
+
+                        <ImageView
+                            android:id="@+id/edit"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginStart="7dp"
+                            android:layout_marginEnd="7dp"
+                            android:tint="@color/colorPrimary"
+                            android:src="@drawable/img_useredit" />
+
+                        <TextView
+                            android:id="@+id/txtAlhawanastudio"
+                            style="@style/OutfitRegularForHeadingWhiteSize16"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/outfit_medium"
+                            android:text="VLOP Studio"
+                            android:textAlignment="viewStart"
+                            android:textSize="@dimen/text_medium" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tabLayout"
+            style="@style/ProfileTabLayout"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="0dp"
+            android:background="@android:color/black"
+            android:paddingTop="0dp"
+            android:paddingBottom="0dp"
+            android:visibility="visible"
+            app:tabIndicatorHeight="1dp"
+            app:tabIndicatorColor="@color/colorPrimary"
+            app:tabIndicatorFullWidth="true"
+            app:tabMode="fixed"
+            app:tabGravity="fill"
+            app:tabIconTint="@color/profile_tab_icon_tint"
+            app:tabRippleColor="@null" />
+
+        <View
+            android:id="@+id/tabStrokeLine"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:visibility="visible"
+            android:background="#1b222f"
+            />
+
+        <!-- Horizontal playlists from profile API (below tabs) -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvProfilePlaylists"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/black"
+            android:clipToPadding="false"
+            android:orientation="horizontal"
+            android:paddingStart="12dp"
+            android:paddingTop="5dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="0dp"
+            android:visibility="gone" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- content under tabs; small top margin keeps gap when playlist chips are hidden -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/contentScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:layout_marginTop="4dp"
+        android:background="@android:color/black"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/viewPager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal" />
+    </androidx.core.widget.NestedScrollView>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:theme="@style/CircularProgress" />
+
+
+    <!--//me only added this for mam comment, if you want this feature then remove the below linearlayout-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <include
+            layout="@layout/layout_prime_banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="32dp"
+            android:layout_marginBottom="10dp"
+            android:visibility="gone" />
+
+        <include
+            layout="@layout/layout_renewal_banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/activity_horizontal_margin"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="@dimen/activity_horizontal_margin"
+            android:layout_marginBottom="10dp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!--<include
+        layout="@layout/layout_prime_banner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="10dp"
+        android:visibility="gone" />
+
+    <include
+        layout="@layout/layout_renewal_banner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/activity_horizontal_margin"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="@dimen/activity_horizontal_margin"
+        android:layout_marginBottom="10dp"
+        android:visibility="gone" />-->
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+</com.app.helper.ProfilePageSwipeRefreshLayout>

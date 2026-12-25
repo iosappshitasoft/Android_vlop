@@ -1,0 +1,698 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/parentLay"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050505"
+    android:keepScreenOn="true"
+    android:fitsSystemWindows="true"
+    android:windowSoftInputMode="stateHidden">
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/activity_toolbar_black" />
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="10dp"
+        app:layout_constraintBottom_toTopOf="@+id/authorizeLay"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/previewLayout"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:animateLayoutChanges="true"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:id="@+id/previewLayout"
+                android:layout_width="match_parent"
+                android:layout_height="168dp"
+                android:layout_gravity="center">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/imagePreview"
+                    android:layout_width="136dp"
+                    android:layout_height="168dp"
+                    android:layout_centerInParent="true"
+                    android:scaleType="centerCrop"
+                    app:cornerRadius="50dp"
+                    app:shapeAppearance="@style/ShapeAppearance.App.CornerRadius" />
+
+                <!-- Photo post carousel (As photos) — hidden for video posts -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvPhotoPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="168dp"
+                    android:clipToPadding="false"
+                    android:orientation="horizontal"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:visibility="gone" />
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/txtPreview"
+                    style="@style/TextWhiteRegular"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_alignParentBottom="true"
+                    android:background="#B3000000"
+                    android:fontFamily="@font/outfit_regular"
+                    android:gravity="center"
+                    android:paddingVertical="6dp"
+                    android:text="@string/preview"
+                    android:textSize="@dimen/text_tiny" />
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/dropDownAnchor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:padding="17dp"
+                android:background="@drawable/bg_post_card_without_outline"
+                android:layout_marginBottom="8dp">
+
+                <com.hendraanggrian.appcompat.socialview.widget.SocialAutoCompleteTextView
+                    android:id="@+id/inputDescriptionTxt"
+                    style="@style/TextBlackRegular1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:completionThreshold="1"
+                    android:dropDownAnchor="@id/dropDownAnchor"
+                    android:focusable="true"
+                    android:fontFamily="@font/outfit_medium"
+                    android:hint="@string/describe_your_video"
+                    android:textColorHint="@color/bottomsheet_textcolor"
+                    android:imeOptions="actionNext"
+                    android:inputType="textMultiLine"
+                    android:gravity="start|top"
+                    android:textAlignment="viewStart"
+                    android:textSize="16sp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:textDirection="ltr"
+                    app:hashtagColor="#1E88E5"
+                    app:socialFlags="hashtag" />
+                <!-- android:maxLength="250" -->
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/hashtagChipLay"
+                    android:layout_width="wrap_content"
+                    android:layout_height="41dp"
+                    android:background="@drawable/bg_post_card"
+                    android:drawablePadding="6dp"
+                    android:fontFamily="@font/outfit_medium"
+                    android:gravity="center_vertical"
+                    android:paddingStart="14dp"
+                    android:paddingTop="8dp"
+                    android:paddingEnd="14dp"
+                    android:paddingBottom="8dp"
+                    android:text="Hashtag"
+                    android:textColor="@color/bottomsheet_textcolor"
+                    android:textSize="14sp"
+                    app:drawableStartCompat="@drawable/vlop_hashtag" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/activePromotionCardLay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_post_card_color"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="14dp"
+                android:paddingTop="12dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="12dp"
+                android:visibility="visible">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:padding="3dp"
+                    android:src="@drawable/vlop_link_background"
+                    app:tint="#1E88E5" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/outfit_semibold"
+                        android:letterSpacing="0"
+                        android:text="Active Promotion"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/txtActivePromotionUrl"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/outfit_regular"
+                        android:letterSpacing="0"
+                        android:maxLines="1"
+                        android:text="https://vlop.shop/summer-collection"
+                        android:textColor="#8E98A8"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <View
+                android:id="@+id/view1"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:visibility="gone"
+                android:layout_below="@+id/dropDownAnchor"
+                android:background="@color/colorDivider" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/hintDes"
+                style="@style/TextAshLight"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/view1"
+                android:layout_marginTop="8dp"
+                android:text="@string/describe_sample_hashtag"
+                android:textSize="@dimen/text_tiny" />
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:orientation="vertical"-->
+<!--                android:padding="10dp"-->
+<!--                android:layout_marginTop="24dp"-->
+<!--                android:background="@drawable/bg_post_card">-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="30dp"
+                android:paddingStart="17dp"
+                android:paddingEnd="17dp"
+                android:paddingTop="20dp"
+                android:paddingBottom="20dp"
+                android:background="@drawable/bg_post_card">
+
+                <!-- Add Poll (new — does not alter location/privacy/audio flow) -->
+                <RelativeLayout
+                    android:id="@+id/addPollLay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:minHeight="28dp"
+                    android:visibility="gone">
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/txtAddPollLabel"
+                        style="@style/TextWhiteRegular"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_toStartOf="@+id/txtPollPreview"
+                        android:fontFamily="@font/outfit_medium"
+                        android:singleLine="true"
+                        android:text="@string/add_poll"
+                        android:textSize="16sp" />
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/txtPollPreview"
+                        style="@style/TextBlackRegular"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="8dp"
+                        android:layout_toStartOf="@+id/pollArrow"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/outfit_regular"
+                        android:gravity="end"
+                        android:maxWidth="160dp"
+                        android:singleLine="true"
+                        android:text=""
+                        android:textColor="#9A9A9A"
+                        android:textSize="@dimen/text_small"
+                        android:visibility="gone" />
+
+                    <ImageView
+                        android:id="@+id/pollArrow"
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:src="@drawable/next_page_arrow"
+                        android:tint="@color/colorPlaceHolder" />
+                </RelativeLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="12dp"
+                    android:background="#202939"
+                    android:visibility="gone"/>
+
+                <RelativeLayout
+                    android:id="@+id/locationLay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:minHeight="28dp"
+                    android:visibility="gone">
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/txtLocationLabel"
+                        style="@style/TextWhiteRegular"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_toStartOf="@+id/txtSelectedLocation"
+                        android:fontFamily="@font/outfit_medium"
+                        android:singleLine="true"
+                        android:text="@string/location"
+                        android:textSize="16sp" />
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/txtSelectedLocation"
+                        style="@style/TextBlackRegular"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="8dp"
+                        android:layout_toStartOf="@+id/locationArrow"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/outfit_regular"
+                        android:gravity="end"
+                        android:maxWidth="180dp"
+                        android:singleLine="true"
+                        android:text=""
+                        android:textColor="#9A9A9A"
+                        android:textSize="@dimen/text_small"
+                        android:visibility="gone" />
+
+                    <ImageView
+                        android:id="@+id/locationArrow"
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:src="@drawable/next_page_arrow"
+                        android:tint="@color/colorPlaceHolder" />
+                </RelativeLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="12dp"
+                    android:visibility="gone"
+                    android:background="#202939" />
+
+                <RelativeLayout
+                    android:id="@+id/who_can"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/hintDes"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginHorizontal="0dp"
+                    android:layout_gravity="center"
+                    android:gravity="center">
+
+                    <com.google.android.material.textview.MaterialTextView
+                        style="@style/TextWhiteRegular"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:layout_toStartOf="@+id/video_view_result"
+                        android:enabled="false"
+                        android:singleLine="true"
+                        android:fontFamily="@font/outfit_medium"
+                        android:text="@string/who_can_view"
+                        android:textSize="14sp"
+                        android:visibility="visible" />
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/video_view_result"
+                        style="@style/TextBlackRegular"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:singleLine="true"
+                        android:layout_toStartOf="@+id/arrowid"
+                        android:textColor="@color/white"
+                        android:layout_marginHorizontal="25dp"
+                        android:text="@string/every_one"
+                        android:textSize="@dimen/text_small" />
+                    <ImageView
+                        android:id="@id/arrowid"
+                        style="@style/TextBlackRegular"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginBottom="-3dp"
+                        android:src="@drawable/vlop_arrow_right" />
+                </RelativeLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_below="@+id/tv_savedFilePath"
+                    android:background="#202939" />
+                <LinearLayout
+                    android:id="@+id/extractLay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginHorizontal="0dp"
+                    android:layout_marginBottom="12dp"
+                    android:visibility="visible">
+
+                    <com.google.android.material.switchmaterial.SwitchMaterial
+                        android:id="@+id/btnExtractAudio"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:layout_marginBottom="15dp"
+                        android:checked="true"
+                        android:fontFamily="@font/outfit_medium"
+                        android:layoutDirection="locale"
+                        android:maxLines="2"
+                        android:minHeight="0dp"
+                        android:text="@string/use_audio_description"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/colorPlaceHolder"
+                        android:textSize="14sp"
+                        android:thumb="@drawable/switch_thumb_white"
+                        app:switchMinWidth="34dp"
+                        app:thumbTextPadding="0dp"
+                        app:track="@drawable/switch_track_selector"
+                        app:useMaterialThemeColors="false" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_below="@+id/tv_savedFilePath"
+                        android:background="#202939" />
+
+                    <LinearLayout
+                        android:id="@+id/audioCategoryLay"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="visible">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/hintDes"
+                            android:layout_marginTop="15dp"
+                            >
+
+                            <com.google.android.material.textview.MaterialTextView
+                                android:id="@+id/labelAudioCategory"
+                                style="@style/TextWhiteRegular"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentStart="true"
+                                android:layout_centerVertical="true"
+                                android:layout_marginEnd="8dp"
+                                android:layout_toStartOf="@+id/txtAudioCategory"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/outfit_medium"
+                                android:maxLines="1"
+                                android:singleLine="true"
+                                android:text="@string/audio_category_new"
+                                android:textSize="14sp"
+                                android:visibility="visible" />
+
+                            <com.google.android.material.textview.MaterialTextView
+                                android:id="@+id/txtAudioCategory"
+                                android:textColorHint="@color/bottomsheet_textcolor"
+                                style="@style/TextBlackRegular"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:layout_marginHorizontal="10dp"
+                                android:layout_toStartOf="@+id/btnAudioCategory"
+                                android:ellipsize="end"
+                                android:gravity="center_vertical|end"
+                                android:hint="@string/select_audio_category"
+                                android:maxWidth="148dp"
+                                android:maxLines="1"
+                                android:singleLine="true"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/text_small"
+                                android:visibility="visible" />
+
+                            <ImageView
+                                android:id="@+id/btnAudioCategory"
+                                style="@style/TextBlackRegular"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_alignParentEnd="true"
+                                android:layout_centerVertical="true"
+                                android:src="@drawable/vlop_arrow_right" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/saveGalleryLay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginBottom="0dp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <com.google.android.material.switchmaterial.SwitchMaterial
+                        android:id="@+id/save_switch"
+                        style="@style/SwitchButtonStyle"
+                        app:thumbTint="@color/white"
+                        app:trackTint="#1E88E5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/who_can"
+                        android:layout_marginEnd="-3dp"
+                        android:checked="false"
+                        android:minHeight="0dp"
+                        android:text="@string/save_gallery"
+                        android:textSize="18sp"
+                        app:switchMinWidth="5dp" />
+
+                    <TextView
+                        android:id="@+id/tv_savedFilePath"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/save_switch"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginBottom="15dp"
+                        android:fontFamily="@font/font_regular"
+                        android:textAlignment="viewStart"
+                        android:textSize="@dimen/text_small"
+                        android:visibility="gone"
+                        tools:text="Saved to /storage/emulated/0/DCIM/Fundoo/Saved"
+                        tools:visibility="visible" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_below="@+id/tv_savedFilePath"
+                        android:background="#202939" />
+
+                </LinearLayout>
+
+
+
+                <LinearLayout
+                    android:id="@+id/noAudioLay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <com.google.android.material.textview.MaterialTextView
+                        style="@style/TextBlackRegular"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="15dp"
+                        android:layout_marginBottom="15dp"
+                        android:enabled="false"
+                        android:maxLines="1"
+                        android:text="@string/no_audio_description"
+                        android:textColor="@color/colorPrimary"
+                        android:textSize="@dimen/text_small"
+                        android:visibility="visible" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#202939" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/authorizeLay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:layout_marginBottom="10dp"
+        android:gravity="center"
+        android:visibility="gone"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/bottomLay">
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/btnAuthorize"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/colorPrimary"
+            android:checked="true"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:shadowColor="@color/colorPrimary" />
+
+        <TextView
+            android:id="@+id/txtAuthorize"
+            style="@style/TextPrimaryLight"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:padding="5dp"
+            android:text="@string/authorize_content"
+            android:textSize="@dimen/text_normal"
+            android:visibility="visible" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bottomLay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="20dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent">
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:visibility="gone"
+            android:layout_marginBottom="12sp"
+            android:background="#202939" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSaveDraft"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:maxLines="1"
+                android:minHeight="0dp"
+                android:paddingTop="15dp"
+                android:paddingBottom="15dp"
+                android:text="@string/save_and_draft"
+                android:fontFamily="@font/outfit_medium"
+                android:gravity="center"
+                android:textSize="15sp"
+                android:lineHeight="22.5sp"
+                android:letterSpacing="0"
+                android:textAllCaps="false"
+                android:textColor="@color/colorBlack"
+                app:backgroundTint="@color/colorWhite"
+                app:cornerRadius="12dp"
+                app:elevation="0dp"
+                android:visibility="visible"
+                app:rippleColor="#22000000" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnPost"
+                style="@style/ButtonPrimaryBold1"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_add_sounds_cancel"
+                android:fontFamily="@font/outfit_semibold"
+                android:gravity="center"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:letterSpacing="0"
+                android:lineHeight="22.5sp"
+                android:text="@string/post"
+                android:textAllCaps="false"
+                android:textColor="@color/colorWhite"
+                android:textSize="15sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/war"
+            android:visibility="gone"
+            style="@style/TextSecondaryLight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/post_video_alert"
+            android:textSize="@dimen/text_tiny" />
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

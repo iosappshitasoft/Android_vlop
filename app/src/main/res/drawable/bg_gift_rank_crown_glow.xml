@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soft gold glow behind crown (same #FFD700 family) -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:centerX="0.5"
+                android:centerY="0.5"
+                android:endColor="#00FFD700"
+                android:gradientRadius="50%p"
+                android:startColor="#55FFD700"
+                android:type="radial" />
+        </shape>
+    </item>
+
+    <item
+        android:bottom="6dp"
+        android:left="6dp"
+        android:right="6dp"
+        android:top="6dp">
+        <shape android:shape="oval">
+            <gradient
+                android:centerX="0.5"
+                android:centerY="0.5"
+                android:endColor="#00FFD700"
+                android:gradientRadius="50%p"
+                android:startColor="#77FFD700"
+                android:type="radial" />
+        </shape>
+    </item>
+
+</layer-list>

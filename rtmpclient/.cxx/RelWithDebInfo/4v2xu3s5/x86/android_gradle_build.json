@@ -1,0 +1,38 @@
+{
+  "buildFiles": [
+    "/Users/hts-mac/Documents/Arun projects/android_alhawanajd/rtmpclient/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/hts-mac/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/hts-mac/Documents/Arun projects/android_alhawanajd/rtmpclient/.cxx/RelWithDebInfo/4v2xu3s5/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/hts-mac/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/hts-mac/Documents/Arun projects/android_alhawanajd/rtmpclient/.cxx/RelWithDebInfo/4v2xu3s5/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "rtmp-jni::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "rtmp-jni",
+      "output": "/Users/hts-mac/Documents/Arun projects/android_alhawanajd/rtmpclient/build/intermediates/cxx/RelWithDebInfo/4v2xu3s5/obj/x86/librtmp-jni.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/hts-mac/Library/Android/sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/hts-mac/Library/Android/sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": []
+}

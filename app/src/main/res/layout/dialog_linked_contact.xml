@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_white_dialog_rounded"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingTop="24dp">
+
+    <ImageView
+        android:id="@+id/imgContactIcon"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:contentDescription="@string/mobile_number"
+        android:src="@drawable/ic_dialog_phone"
+        app:tint="#111111" />
+
+    <TextView
+        android:id="@+id/tvContactTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/outfit_semibold"
+        android:gravity="center"
+        android:textAlignment="center"
+        android:textDirection="locale"
+        android:textColor="#111111"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvContactDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/outfit_regular"
+        android:gravity="center"
+        android:lineSpacingExtra="2dp"
+        android:textColor="#8A8A8A"
+        android:textSize="13sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="20dp"
+        android:background="#E6E6E6" />
+
+    <TextView
+        android:id="@+id/btnChangeContact"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:fontFamily="@font/outfit_medium"
+        android:gravity="center"
+        android:text="@string/change_phone"
+        android:textColor="#111111"
+        android:textSize="16sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E6E6E6" />
+
+    <TextView
+        android:id="@+id/btnUnlinkContact"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:fontFamily="@font/outfit_medium"
+        android:gravity="center"
+        android:text="@string/unlink_phone"
+        android:textColor="#111111"
+        android:textSize="16sp" />
+
+</LinearLayout>

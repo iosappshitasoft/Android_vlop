@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Poll option badges / hints: أ ب ج د -->
+    <string-array name="poll_option_letters">
+        <item>أ</item>
+        <item>ب</item>
+        <item>ج</item>
+        <item>د</item>
+    </string-array>
+</resources>

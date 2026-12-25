@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Circular swap arrows (purple) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,8c-15.46,0 -28,12.54 -28,28"
+        android:strokeWidth="4"
+        android:strokeColor="#832D85"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#832D85"
+        android:pathData="M8,36l6,-10 8,4z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,64c15.46,0 28,-12.54 28,-28"
+        android:strokeWidth="4"
+        android:strokeColor="#832D85"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#832D85"
+        android:pathData="M64,36l-6,10 -8,-4z" />
+</vector>

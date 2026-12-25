@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="16dp"
+    android:paddingTop="12dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="12dp">
+
+    <!-- Single avatar OR stacked pair when users.size > 1 -->
+    <FrameLayout
+        android:id="@+id/avatarStack"
+        android:layout_width="52dp"
+        android:layout_height="48dp">
+
+        <!-- Back / second user (offset) -->
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/imgAvatarSecond"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_gravity="top|end"
+            android:scaleType="centerCrop"
+            android:src="@drawable/default_profile_image"
+            android:visibility="gone"
+            app:riv_border_color="@color/colorBlack"
+            app:riv_border_width="1.5dp"
+            app:riv_mutate_background="true"
+            app:riv_oval="true"
+            tools:visibility="visible" />
+
+        <!-- Front / first user -->
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/imgAvatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="bottom|start"
+            android:scaleType="centerCrop"
+            android:src="@drawable/default_profile_image"
+            app:riv_border_color="@color/colorBlack"
+            app:riv_border_width="1.5dp"
+            app:riv_mutate_background="true"
+            app:riv_oval="true" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/txtMessage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:fontFamily="@font/outfit_medium"
+        android:gravity="start"
+        android:lineSpacingExtra="2dp"
+        android:maxLines="3"
+        android:textAlignment="viewStart"
+        android:textColor="@color/colorWhite"
+        android:textDirection="ltr"
+        android:textSize="14sp"
+        tools:text="Aya starts following you  1d" />
+
+    <FrameLayout
+        android:id="@+id/thumbContainer"
+        android:layout_width="48dp"
+        android:layout_height="48dp">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/imgThumb"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            app:riv_corner_radius="6dp"
+            app:riv_oval="false"
+            tools:src="@drawable/novideo_placeholder"
+            tools:visibility="visible" />
+
+        <FrameLayout
+            android:id="@+id/emptyThumbLay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_activity_thumb_empty"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_gravity="center"
+                android:contentDescription="@null"
+                android:src="@drawable/no_video" />
+        </FrameLayout>
+    </FrameLayout>
+</LinearLayout>

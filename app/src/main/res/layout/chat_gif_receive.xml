@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Same bubble placement as image receive; plain ImageView so GIF keeps animating -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/itemLay"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="10dp"
+    android:paddingTop="4dp"
+    android:paddingEnd="10dp"
+    android:paddingBottom="4dp">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/userImage"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignBottom="@+id/imageLay1"
+        android:adjustViewBounds="true"
+        android:scaleType="centerCrop"
+        android:src="@drawable/default_profile_image"
+        android:visibility="visible"
+        app:riv_corner_radius="65dp"
+        app:riv_mutate_background="true" />
+
+    <FrameLayout
+        android:id="@+id/imageLay1"
+        android:layout_width="180dp"
+        android:layout_height="200dp"
+        android:layout_marginStart="8dp"
+        android:layout_toEndOf="@+id/userImage"
+        android:background="@drawable/bg_chat_gif_round"
+        android:clipChildren="true"
+        android:clipToOutline="true"
+        android:outlineProvider="background">
+
+        <ImageView
+            android:id="@+id/gifImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:contentDescription="@null" />
+
+        <RelativeLayout
+            android:id="@+id/downloadLay"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:layout_gravity="center"
+            android:backgroundTint="#80000000"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/btnDownload"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_centerInParent="true"
+                android:src="@drawable/download"
+                android:visibility="visible" />
+
+            <com.app.external.ProgressWheel xmlns:ProgressWheel="http://schemas.android.com/tools"
+                android:id="@+id/downloadProgress"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_centerInParent="true"
+                android:visibility="gone"
+                ProgressWheel:matProg_barColor="@color/white"
+                ProgressWheel:matProg_barWidth="2dp"
+                ProgressWheel:matProg_rimColor="#40FFFFFF"
+                ProgressWheel:matProg_rimWidth="2dp" />
+        </RelativeLayout>
+    </FrameLayout>
+
+    <!-- Side status (right of received gif): share — other chats only -->
+    <FrameLayout
+        android:id="@+id/sideStatusLay"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignTop="@id/imageLay1"
+        android:layout_alignBottom="@id/imageLay1"
+        android:layout_marginStart="8dp"
+        android:layout_toEndOf="@id/imageLay1"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/ivSendFail"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:background="@drawable/circle_red_background"
+            android:padding="4dp"
+            android:src="@android:drawable/ic_dialog_alert"
+            android:visibility="gone"
+            app:tint="@color/colorWhite" />
+
+        <ProgressBar
+            android:id="@+id/sideLoader"
+            style="?android:attr/progressBarStyleSmall"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:indeterminate="true"
+            android:indeterminateTint="@color/colorWhite"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/ivShare"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_chat_side_action_circle"
+            android:padding="6dp"
+            android:src="@drawable/share_svg"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/txtChatTime"
+        style="@style/TextPrimaryLight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/imageLay1"
+        android:layout_alignStart="@+id/imageLay1"
+        android:layout_marginTop="6dp"
+        android:textColor="#A8A8A8"
+        android:textSize="@dimen/text_small"
+        android:visibility="gone" />
+</RelativeLayout>

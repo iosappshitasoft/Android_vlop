@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/Users/hts-mac/Documents/Arun projects/android_alhawanajd/gpuimagefilter/.cxx/RelWithDebInfo/55ms37l1/arm64-v8a",
+  "command": "/Users/hts-mac/Library/Android/sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/Users/hts-mac/Library/Android/sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dyuv_decoder_EXPORTS -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv-decoder.dir/yuv-decoder.c.o -c \"/Users/hts-mac/Documents/Arun projects/android_alhawanajd/gpuimagefilter/src/main/cpp/yuv-decoder.c\"",
+  "file": "/Users/hts-mac/Documents/Arun projects/android_alhawanajd/gpuimagefilter/src/main/cpp/yuv-decoder.c"
+}
+]

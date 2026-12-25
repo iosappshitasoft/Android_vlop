@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/itemLay"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="locale"
+    android:paddingTop="3dp"
+    android:paddingBottom="3dp"
+    android:paddingStart="10dp"
+    android:paddingEnd="10dp">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/userImage"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignBottom="@+id/textLay"
+        android:adjustViewBounds="true"
+        android:scaleType="centerCrop"
+        android:src="@drawable/default_profile_image"
+        android:visibility="visible"
+        app:riv_corner_radius="65dp"
+        app:riv_mutate_background="true" />
+
+    <LinearLayout
+        android:id="@+id/textLay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="72dp"
+        android:layout_toEndOf="@+id/userImage"
+        android:background="@drawable/chat_receive_bg"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:layoutDirection="locale"
+        android:textDirection="locale">
+
+        <TextView
+            android:id="@+id/txtMessage"
+            style="@style/TextBlackLight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:autoLink="all"
+            android:clickable="true"
+            android:lineSpacingExtra="2dp"
+            android:paddingStart="12dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="8dp"
+            android:textColor="@color/colorWhite"
+            android:textColorLink="@color/colorPrimary"
+            android:textDirection="locale"
+            android:layoutDirection="locale"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtChatTime"
+        style="@style/TextSecondaryRegular"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textLay"
+        android:layout_alignStart="@+id/textLay"
+        android:layout_marginTop="4dp"
+        android:textColor="#A8A8A8"
+        android:textDirection="locale"
+        android:layoutDirection="locale"
+        android:textSize="@dimen/text_small"
+        android:visibility="gone" />
+</RelativeLayout>

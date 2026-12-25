@@ -1,0 +1,12 @@
+# ninja log v5
+0	1431	1796622044545698416	CMakeFiles/yuv-decoder.dir/yuv-decoder.c.o	1a2b67113b9d5a90
+1432	2791	1796622045904971270	/Users/hts-admin/Downloads/android_alhawanajd/gpuimagefilter/build/intermediates/cxx/Debug/7152123g/obj/arm64-v8a/libyuv-decoder.so	be87ed33fe1a25cd
+0	347	0	clean	f8044e20425c1c9d
+48	1926	1796994613952869204	CMakeFiles/yuv-decoder.dir/yuv-decoder.c.o	1a2b67113b9d5a90
+1926	3225	1796994615248512468	/Users/hts-admin/Downloads/android_alhawanajd/gpuimagefilter/build/intermediates/cxx/Debug/7152123g/obj/arm64-v8a/libyuv-decoder.so	be87ed33fe1a25cd
+0	349	0	clean	f8044e20425c1c9d
+1	2256	1797078766005630808	CMakeFiles/yuv-decoder.dir/yuv-decoder.c.o	1a2b67113b9d5a90
+2256	3238	1797078766997990748	/Users/hts-admin/Downloads/android_alhawanajd/gpuimagefilter/build/intermediates/cxx/Debug/7152123g/obj/arm64-v8a/libyuv-decoder.so	be87ed33fe1a25cd
+1	1080	0	clean	f8044e20425c1c9d
+0	1710	1797330143683787102	CMakeFiles/yuv-decoder.dir/yuv-decoder.c.o	1a2b67113b9d5a90
+1711	3022	1797330144992440318	/Users/hts-admin/Downloads/android_alhawanajd/gpuimagefilter/build/intermediates/cxx/Debug/7152123g/obj/arm64-v8a/libyuv-decoder.so	be87ed33fe1a25cd

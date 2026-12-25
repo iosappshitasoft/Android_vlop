@@ -1,0 +1,1622 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VLOP</string>
+    <string name="text_host">المضيف</string>
+    <string name="layout_direction">1</string>
+    <string name="join">انضمام</string>
+
+    <string name="text_end_stream">ينتهي البث الآن</string>
+    <string name="googleplus">المتابعة باستخدام Google </string>
+    <string name="login_with_apple">تسجيل الدخول باستخدام Apple</string>
+    <string name="login_with_mobile">تسجيل الدخول عن طريق الجوال</string>
+    <string name="enter_verification_code">أدخل رمز التحقق</string>
+    <string name="we_have_sent_otp">لقد أرسلنا رمز التحقق إلى رقمك</string>
+    <string name="resend_otp">إعادة إرسال الرمز</string>
+    <string name="resend_code_in">إعادة الإرسال خلال %1$s</string>
+    <string name="mobile_number">رقم الجوال</string>
+    <string name="facebook">المتابعة باستخدام فيسبوك</string>
+    <string name="snap_and_share">التقط و شارك كل\nاللحظات</string>
+    <string name="millions_of_people_waiting">الملايين من الناس ينتظرونك </string>
+    <string-array name="gender_options">
+        <item>اختر الجنس</item>
+        <item>ذكر</item>
+        <item>أنثى</item>
+        <item>أفضل عدم الإجابة </item>
+    </string-array>
+    <string name="share_video">مشاركة الفيديو</string>
+    <string name="shared_a">شارك</string>
+    <string name="terms_and_conditions_des">من خلال الاستمرار، فإنك توافق على الشروط والأحكام</string>
+    <string name="bio">السيرة الذاتية</string>
+    <string name="max_characters">كحد أقصى 50 حرفًا</string>
+    <string name="Skip">تخطي</string>
+    <string name="guest_login">تسجيل دخول الضيف</string>
+    <string name="choose_your">اختر خاصتك</string>
+    <string name="interests">الإهتمامات</string>
+    <string name="get_personalized">احصل على توصيات فيديو مخصصة لك</string>
+    <string name="fab_content">حدد اهتمامك</string>
+    <string name="interest_warning">الرجاء تحديد اهتمامك</string>
+    <string name="following">اتابعه</string>
+    <string name="foryou">لك</string>
+    <string name="addafav">أضف إلى المفضلة</string>
+    <string name="addafav2">أضف إلى المفضلة</string>
+    <string name="favourites">المفضلة</string>
+    <string name="unFav">إزالة من المفضلة</string>
+    <string name="report_success_alert">شكرًا لك، تم إرسال البلاغ بنجاح.</string>
+    <string name="add_fav_video_success">تمت إضافة الفيديو إلى المفضلة</string>
+    <string name="add_fav_video_removed">تمت إزالة الفيديو من المفضلة</string>
+    <string name="video_call">اتصال فيديو</string>
+    <string name="Original_sound">الصوت الأصلي</string>
+    <string name="sounds">أصوات</string>
+    <string name="adjust_volume">ضبط الصوت</string>
+    <string name="adjust_volume_original">الأصلي</string>
+    <string name="adjust_volume_sound">صوت</string>
+    <string name="add_sounds">إضافة أصوات</string>
+    <string name="choose_sound_type_for_video">اختر نوع الصوت لفيديوك</string>
+    <string name="browse_your_sound_library">تصفح مكتبة الأصوات</string>
+    <string name="commercial_sounds">أصوات تجارية</string>
+    <string name="licensed_tracks_for_commercial_use">مقاطع مرخّصة للاستخدام التجاري</string>
+    <string name="search_songs_or_artists">ابحث عن أغاني أو فنانين</string>
+    <string name="use">استخدم</string>
+    <string name="commercial_audio_cannot_off">هذا صوت تجاري ولا يمكنك تعطيله</string>
+    <string name="upload_sounds">تحميل الأصوات</string>
+    <string name="liked_videos">الفيديوهات المفضلة </string>
+    <string name="liked">أعجبني</string>
+    <string name="preview">معاينة</string>
+    <string name="discard_recording_progress">  هل تريد تجاهل الصوت الحالي واكمال التسجيل؟</string>
+    <string name="reshoot">إعادة التصوير</string>
+    <string name="add_comment">أضف تعليق</string>
+    <string name="gift_to_cash">لديك هدايا بقيمة %1$s و%2$s</string>
+    <string name="text_joined">انضم</string>
+    <string name="portrait">عمودي</string>
+    <string name="describe_your_video">صف الفيديو الخاص بك</string>
+    <string name="describe_sample_hashtag">على سبيل المثال # الصداقة # الطبيعة</string>
+    <string name="post_hashtags_chip"># الوسوم</string>
+    <string name="who_can_post_comments">من يمكنه نشر التعليقات</string>
+    <string name="who_can_send_message">من يمكنه إرسال الرسالة</string>
+    <string name="Everyone">الجميع</string>
+    <string name="block_lists">قائمة الحظر</string>
+    <string name="save_gallery">الحفظ في معرض الصور</string>
+    <string name="post">نشر</string>
+    <string name="save_and_draft">حفظ المسودة</string>
+    <string name="draft">مسودة</string>
+    <string name="no_drafts_found">لا توجد مسودات</string>
+    <string name="posts">المنشورات</string>
+    <string name="alert_close_this_video">هل تريد إغلاق هذا الفيديو؟</string>
+    <string name="text_sent_new">تم الإرسال</string>
+    <string name="text_sent">أرسل</string>
+    <string name="upload_and_skip">تحميل الصورة أو تخطي</string>
+    <string name="name">اسم</string>
+    <string name="date_of_birth">تاريخ الميلاد (اختياري)</string>
+    <string name="next">التالي</string>
+    <string name="see_more">عرض المزيد</string>
+    <string name="as_photos">كصور</string>
+    <string name="as_videos">كفيديو</string>
+    <string name="please_pick_photos">يرجى اختيار صورة واحدة على الأقل</string>
+    <string name="max_photos_limit">يمكنك رفع 20 صورة كحد أقصى</string>
+    <string name="describe_your_photo">صف صورتك</string>
+    <string name="posted_successfully">تم النشر بنجاح</string>
+    <string name="gender">(اختياري) الجنس</string>
+    <string name="gender_alert">الرجاء تحديد جنسك</string>
+    <string name="enter_name">أدخل الاسم</string>
+    <string name="enter_user_name">أدخل اسم المستخدم</string>
+    <string name="enter_date_of_birth">أدخل تاريخ الميلاد</string>
+    <string name="no_internet_connection">لا يوجد اتصال بالإنترنت</string>
+    <string name="internet_disturb">تعذر الاتصال بالإنترنت. حاول مرة أخرى</string>
+    <string name="away_from_chat">بعيدا عن المحادثة</string>
+    <string name="privacy_settings">الخصوصية والإعدادات</string>
+    <string name="settings">الإعدادات</string>
+    <string name="okay">تمام</string>
+    <string name="free_coins">عملات مجانية</string>
+    <string name="pick_image_intent_text">اختر صورة</string>
+    <string name="storage_error">يرجى السماح بالوصول إلى مساحة التخزين</string>
+    <string name="camera_permission_error">تمكين إذن الكاميرا</string>
+    <string name="require_permission">يلزم منح الإذن</string>
+    <string name="audio_record_error">قم بتمكين أذونات الميكروفون والتخزين</string>
+    <string name="camera_storage_error">تمكين أذونات الكاميرا والتخزين</string>
+    <string name="camera_photos_storage_error">تمكين الكاميرا والصور ، أذونات مقاطع الفيديو</string>
+    <string name="camera_microphone_permission_error">تمكين أذونات الكاميرا والميكروفون</string>
+    <string name="camera_microphone_phone_state_permission_error">تمكين الكاميرا ، الميكروفون ، اقرأ أذونات حالة الهاتف</string>
+    <string name="camera_microphone_bluetooth_permission_error">تمكين الكاميرا والميكروفون والبلوتوث وقراءة أذونات حالة الهاتف</string>
+    <string name="touch_to_full">اضغط لعرض ملء الشاشة</string>
+    <string name="strem_live">مباشر</string>
+    <string name="followings">اتابعه</string>
+    <string name="fans">المتابعين</string>
+    <string name="tab_followers_count">%s المتابعين</string>
+    <string name="tab_following_count">%s اتابعه</string>
+    <string name="hearts">الإعجابات</string>
+    <string name="gems">جواهر</string>
+    <string name="gifts">الهدايا</string>
+    <string name="expired">منتهي الصلاحية</string>
+    <string name="your_membership">عضويتك</string>
+    <string name="renewal">التجديد</string>
+    <string name="payment_id">معرف الدفع</string>
+    <string name="save">حفظ</string>
+    <string name="sound_custom_name_title">حفظ الصوت</string>
+    <string name="sound_custom_name_optional">أضف اسمًا مخصصًا (اختياري)</string>
+    <string name="sound_custom_name_hint">أدخل اسمك المخصص</string>
+    <string name="move_and_scale">تحريك وتكبير</string>
+    <string name="pinch_to_zoom_drag_to_crop">قرّب للتكبير · اسحب لاختيار القص</string>
+    <string name="save_only">حفظ</string>
+    <string name="swipe_change_photo">مرر لتغيير الصورة</string>
+    <string name="swipe_to_see_followings">مرر لليمين لرؤية متابعاتك</string>
+    <string name="swipe_to_see_followers">مرر لليسار لرؤية متابعينك</string>
+    <string name="swipe_to_see_other_followings">مرر يميننا لرؤية متابعة هذا المستخدم</string>
+    <string name="swipe_to_see_other_followers">مرر يسارا لرؤية المتابعين بالمستخدم</string>
+    <string name="use_this_hash_tag">استخدم هذا الهشتاق</string>
+    <string name="use_this_sound">استخدم هذا الصوت</string>
+    <string name="use_sound">استخدم الصوت</string>
+    <string name="music_posts_count">%1$s منشور</string>
+    <string name="search_sound_meta">%1$s • %2$s فيديو</string>
+    <string name="original_audio">صوت أصلي</string>
+    <string name="sound_fallback">صوت</string>
+    <string name="related_videos">فيديوهات ذات علاقة</string>
+    <string name="selected_song_sucess">تم اختيار الصوت بنجاح</string>
+    <string name="flip">اقلب</string>
+    <string name="timer">مؤقت</string>
+    <string name="filter">الفلاتر</string>
+    <string name="flash">فلاش</string>
+    <string name="flash_not_support">فلاش غير مدعوم</string>
+    <string name="search_sounds">البحث عن الأصوات</string>
+    <string name="search_fav">البحث في المفضلات</string>
+    <string name="txt_warning">الرجاء إدخال الوصف</string>
+    <string name="text_send_request">إرسال طلب للانضمام إلى</string>
+    <string name="text_gift_to">إهداء إلى</string>
+    <string name="text_rejected">مرفوض</string>
+    <string name="text_accepted">مقبول</string>
+    <string name="text_rejected_your_request">تم رفض طلبك</string>
+    <string name="text_accepted_your_request">تم قبول طلبك</string>
+    <string name="unblock_follow_description">أزل الحظر عن المستخدم لتتمكن من متابعته</string>
+    <string name="host_stream_end_description">أنهى المضيف البث المباشر</string>
+    <string name="text_live_viewers_discription">يمكنك دعوة أحد المشاهدين للانضمام إليك في البث المباشر</string>
+    <string name="text_live_viewers_new">ابدأ البث المباشر مع</string>
+    <string name="follow_new">متابعة</string>
+    <string name="unfollow">إلغاء المتابعة</string>
+    <string name="invalid_url_title">عنوان URL غير صالح</string>
+    <string name="invalid_url_text">أدى عنوان URL أو الغرفة التي أدخلتها إلى عنوان URL غير صالح: %1$s</string>
+    <string name="channel_error_title">خطأ في الإتصال</string>
+    <string name="camera2_texture_only_error">خطأ في إعداد الكاميرا لابد من التمكين من إعدادات الهاتف</string>
+    <string name="swipe_to_skip">مرر للتخطي</string>
+    <string name="no_followers_yet">لا يوجد متابعون حتى الآن</string>
+    <string name="no_followings_yet">لم تتابع أي حساب حتى الآن</string>
+    <string name="no_gems_list_found">لم يتم العثور على عملات</string>
+    <string name="no_gift">لاتوجد هدايا</string>
+    <string name="no_gift_founded">لم يتم العثور على هدايا</string>
+    <string name="no">لا</string>
+    <string name="really_want_exit">هل تريد الخروج؟</string>
+    <string name="really_want_logout">هل أنت متأكد أنك تريد تسجيل الخروج؟</string>
+    <string name="really_want_clear">هل تريد مسح المحادثة؟</string>
+    <string name="profile_updated_successfully">تم تحديث الملف الشخصي بنجاح</string>
+    <string name="male">ذكر</string>
+    <string name="female">أنثى</string>
+    <string name="account_deactivated_by_admin">تم إلغاء تنشيط حسابك بواسطة الإدارة</string>
+    <string name="broadcast_deactivated_by_admin">تم حظر البث بواسطة الإدارة</string>
+    <string name="get_prime_benefits">احصل على ميزات البرايم</string>
+    <string name="subscribe">اشتراك</string>
+    <string name="stickers">ملصقات</string>
+    <string name="chat_message_hint">رسالة...</string>
+    <string name="chat_seen">تمت المشاهدة</string>
+    <string name="dm_notif_sent_message">أرسل لك رسالة</string>
+    <string name="dm_notif_sent_image">أرسل صورة</string>
+    <string name="dm_notif_sent_video">أرسل فيديو</string>
+    <string name="dm_notif_sent_gif">أرسل صورة GIF</string>
+    <string name="admin_notif_report_comment_removed">تمت مراجعة بلاغك، وتم حذف التعليق المُبلَّغ عنه نهائياً من قبل فريق الإشراف.</string>
+    <string name="giphy">جيفي</string>
+    <string name="search_giphy">بحث في </string>
+    <string name="no_giphy_results">لا توجد نتائج</string>
+    <string name="congratulations_you_got">مبروك, لقد حصلت</string>
+    <string name="gems_free_coins"> على العملات  </string>
+    <string name="coins">عملات</string>
+    <string name="report_user">الإبلاغ عن المستخدم</string>
+    <string name="report_video">يرجى تحديد سبب البلاغ</string>
+    <string name="unreported">تراجع عن التبليغ</string>
+    <string name="undo_report_successfully">التراجع عن التبليغ بنجاح</string>
+    <string name="user_alert_message">لا يمكنك إرسال رسالة إلى هذا المستخدم</string>
+    <string name="prime">برايم</string>
+    <string name="send">أرسل</string>
+    <string name="copy_link">نسخ الرابط</string>
+    <string name="whatsApp">واتساب</string>
+    <string name="messenger">Facebook</string>
+    <string name="shareTo">مشاركة إلى</string>
+    <string name="no_comments">لا تعليقات حتى الآن</string>
+    <string name="creator_turned_off_comments">قام هذا المنشئ بإيقاف التعليقات</string>
+    <string name="not_enough_gems"> العملات غير كافية</string>
+    <string name="location">الموقع</string>
+    <string name="add_location">إضافة موقع</string>
+    <string name="search_locations">البحث عن المواقع</string>
+    <string name="nearby_places">الأماكن الشائعة القريبة</string>
+    <string name="search_results">نتائج البحث</string>
+    <string name="no_locations_found">لم يتم العثور على مواقع</string>
+    <string name="location_permission_needed">اسمح بالوصول إلى الموقع لعرض الأماكن القريبة</string>
+    <string name="select_all">اختر الكل</string>
+    <string name="no_gems_yet">لاتوجد لديك عملات حتى الآن</string>
+    <string name="free_gems_content">ادعُ صديقًا واحدًا للانضمام إلى VLOP واحصل على %1$s عملات، وشاهد الفيديو للحصول على عملات مجانية</string>
+    <string name="invite_friends_reward">ادعُ أصدقاءك</string>
+    <string name="refer_your_friends">إحالة لأصدقائك</string>
+    <string name="invite_friends">ادعو أصدقاء</string>
+    <string name="watch_video">شاهد الفيديو</string>
+    <string name="not_now">ليس الآن</string>
+    <string name="buy_gems">شراء العملات</string>
+    <string name="insufficient_funds">رصيد غير كاف</string>
+    <string name="subscription_price">سعر الاشتراك</string>
+    <string name="premium_member">العضوية المميزة</string>
+    <string name="purchase_cancelled">تم إلغاء عملية الشراء</string>
+    <string name="gems_purchase_response">تم تحديث العملات في محفظتك</string>
+    <string name="pref_room_key" translatable="false">room_preference</string>
+    <string name="request_sent_successfully">تم إرسال الطلب بنجاح</string>
+    <string name="pref_room_list_key" translatable="false">room_list_preference</string>
+    <string name="pref_videosettings_key" translatable="false">video_settings_key</string>
+    <string name="pref_videosettings_title" translatable="false">WebRTC video settings.</string>
+    <string name="pref_videocall_key" translatable="false">videocall_preference</string>
+    <string name="pref_videocall_title" translatable="false">Video call.</string>
+    <string name="pref_videocall_dlg" translatable="false">Enable video in a call.</string>
+    <string name="pref_videocall_default" translatable="false">true</string>
+    <string name="pref_screencapture_key" translatable="false">screencapture_preference</string>
+    <string name="pref_screencapture_title" translatable="false">Use screencapture.</string>
+    <string name="pref_screencapture_default" translatable="false">false</string>
+    <string name="pref_camera2_key" translatable="false">camera2_preference</string>
+    <string name="pref_camera2_title" translatable="false">Use Camera2.</string>
+    <string name="pref_camera2_default" translatable="false">true</string>
+    <string name="pref_resolution_key" translatable="false">resolution_preference</string>
+    <string name="pref_resolution_title" translatable="false">Video resolution.</string>
+    <string name="pref_resolution_dlg" translatable="false">Enter AppRTC local video resolution.</string>
+    <string name="pref_resolution_default" translatable="false">Default</string>
+    <string name="pref_fps_key" translatable="false">fps_preference</string>
+    <string name="pref_fps_title" translatable="false">Camera fps.</string>
+    <string name="pref_fps_dlg" translatable="false">Enter local camera fps.</string>
+    <string name="pref_fps_default" translatable="false">Default</string>
+    <string name="pref_capturequalityslider_key" translatable="false">capturequalityslider_preference</string>
+    <string name="pref_capturequalityslider_title" translatable="false">Capture quality slider.</string>
+    <string name="pref_capturequalityslider_dlg" translatable="false">Enable slider for changing capture quality.</string>
+    <string name="pref_capturequalityslider_default" translatable="false">false</string>
+    <string name="pref_maxvideobitrate_key" translatable="false">maxvideobitrate_preference</string>
+    <string name="pref_maxvideobitrate_title" translatable="false">Maximum video bitrate setting.</string>
+    <string name="pref_maxvideobitrate_dlg" translatable="false">Maximum video bitrate setting.</string>
+    <string name="pref_maxvideobitrate_default" translatable="false">Default</string>
+    <string name="pref_maxvideobitratevalue_key" translatable="false">maxvideobitratevalue_preference</string>
+    <string name="pref_maxvideobitratevalue_title" translatable="false">Video encoder maximum bitrate.</string>
+    <string name="pref_maxvideobitratevalue_dlg" translatable="false">Enter video encoder maximum bitrate in kbps.</string>
+    <string name="pref_maxvideobitratevalue_default" translatable="false">1700</string>
+    <string name="pref_videocodec_key" translatable="false">videocodec_preference</string>
+    <string name="pref_videocodec_title" translatable="false">Default video codec.</string>
+    <string name="pref_videocodec_dlg" translatable="false">Select default video codec.</string>
+    <string name="pref_videocodec_default" translatable="false">VP8</string>
+    <string name="pref_hwcodec_key" translatable="false">hwcodec_preference</string>
+    <string name="pref_hwcodec_title" translatable="false">Video codec hardware acceleration.</string>
+    <string name="pref_hwcodec_dlg" translatable="false">Use hardware accelerated video codec (if available).</string>
+    <string name="pref_hwcodec_default" translatable="false">true</string>
+    <string name="pref_capturetotexture_key" translatable="false">capturetotexture_preference</string>
+    <string name="pref_capturetotexture_title" translatable="false">Video capture to surface texture.</string>
+    <string name="pref_capturetotexture_dlg" translatable="false">Capture video to textures (if available).</string>
+    <string name="pref_capturetotexture_default" translatable="false">true</string>
+    <string name="pref_flexfec_key" translatable="false">flexfec_preference</string>
+    <string name="pref_flexfec_title" translatable="false">Codec-agnostic Flexible FEC.</string>
+    <string name="pref_flexfec_dlg" translatable="false">Enable FlexFEC.</string>
+    <string name="pref_flexfec_default" translatable="false">false</string>
+    <string name="pref_audiosettings_key" translatable="false">audio_settings_key</string>
+    <string name="pref_audiosettings_title" translatable="false">WebRTC audio settings.</string>
+    <string name="pref_startaudiobitrate_key" translatable="false">startaudiobitrate_preference</string>
+    <string name="pref_startaudiobitrate_title" translatable="false">Audio bitrate setting.</string>
+    <string name="pref_startaudiobitrate_dlg" translatable="false">Audio bitrate setting.</string>
+    <string name="pref_startaudiobitrate_default" translatable="false">Default</string>
+    <string name="pref_startaudiobitratevalue_key" translatable="false">startaudiobitratevalue_preference</string>
+    <string name="pref_startaudiobitratevalue_title" translatable="false">Audio codec bitrate.</string>
+    <string name="pref_startaudiobitratevalue_dlg" translatable="false">Enter audio codec bitrate in kbps.</string>
+    <string name="pref_startaudiobitratevalue_default" translatable="false">32</string>
+    <string name="pref_audiocodec_key" translatable="false">audiocodec_preference</string>
+    <string name="pref_audiocodec_title" translatable="false">Default audio codec.</string>
+    <string name="pref_audiocodec_dlg" translatable="false">Select default audio codec.</string>
+    <string name="pref_audiocodec_default" translatable="false">OPUS</string>
+    <string name="pref_noaudioprocessing_key" translatable="false">audioprocessing_preference</string>
+    <string name="pref_noaudioprocessing_title" translatable="false">Disable audio processing.</string>
+    <string name="pref_noaudioprocessing_dlg" translatable="false">Disable audio processing pipeline.</string>
+    <string name="pref_noaudioprocessing_default" translatable="false">false</string>
+    <string name="pref_aecdump_key" translatable="false">aecdump_preference</string>
+    <string name="pref_aecdump_title" translatable="false">Create aecdump.</string>
+    <string name="pref_aecdump_dlg" translatable="false">Enable diagnostic audio recordings.</string>
+    <string name="pref_aecdump_default" translatable="false">false</string>
+    <string name="pref_enable_save_input_audio_to_file_key" translatable="false">enable_key</string>
+    <string name="pref_enable_save_input_audio_to_file_title" translatable="false">Save input audio to file.</string>
+    <string name="pref_enable_save_input_audio_to_file_dlg" translatable="false">Save input audio to file.</string>
+    <string name="pref_enable_save_input_audio_to_file_default" translatable="false">true</string>
+    <string name="pref_opensles_key" translatable="false">opensles_preference</string>
+    <string name="pref_opensles_title" translatable="false">Use OpenSL ES for audio playback.</string>
+    <string name="pref_opensles_dlg" translatable="false">Use OpenSL ES for audio playback.</string>
+    <string name="pref_opensles_default" translatable="false">false</string>
+    <string name="pref_disable_built_in_aec_key" translatable="false">disable_built_in_aec_preference</string>
+    <string name="pref_disable_built_in_aec_title" translatable="false">Disable hardware AEC.</string>
+    <string name="pref_disable_built_in_aec_dlg" translatable="false">Disable hardware AEC.</string>
+    <string name="pref_disable_built_in_aec_default" translatable="false">false</string>
+    <string name="pref_disable_built_in_agc_key" translatable="false">disable_built_in_agc_preference</string>
+    <string name="pref_disable_built_in_agc_title" translatable="false">Disable hardware AGC.</string>
+    <string name="pref_disable_built_in_agc_dlg" translatable="false">Disable hardware AGC.</string>
+    <string name="pref_disable_built_in_agc_default" translatable="false">false</string>
+    <string name="pref_disable_built_in_ns_key" translatable="false">disable_built_in_ns_preference</string>
+    <string name="pref_disable_built_in_ns_title" translatable="false">Disable hardware NS.</string>
+    <string name="pref_disable_built_in_ns_dlg" translatable="false">Disable hardware NS.</string>
+    <string name="pref_disable_built_in_ns_default" translatable="false">false</string>
+    <string name="pref_disable_webrtc_agc_and_hpf_key" translatable="false">disable_webrtc_agc_and_hpf_preference</string>
+    <string name="pref_disable_webrtc_agc_and_hpf_title" translatable="false">Disable WebRTC AGC and HPF.</string>
+    <string name="pref_disable_webrtc_agc_default" translatable="false">false</string>
+    <string name="pref_speakerphone_key" translatable="false">speakerphone_preference</string>
+    <string name="pref_speakerphone_title" translatable="false">Speakerphone.</string>
+    <string name="pref_speakerphone_dlg" translatable="false">Speakerphone.</string>
+    <string name="pref_speakerphone_default" translatable="false">auto</string>
+    <string name="pref_datasettings_key" translatable="false">data_settings_key</string>
+    <string name="pref_datasettings_title" translatable="false">WebRTC data channel settings.</string>
+    <string name="pref_enable_datachannel_key" translatable="false">enable_datachannel_preference</string>
+    <string name="pref_enable_datachannel_title" translatable="false">Enable datachannel.</string>
+    <string name="pref_enable_datachannel_default" translatable="false">true</string>
+    <string name="pref_ordered_key" translatable="false">ordered_preference</string>
+    <string name="pref_ordered_title" translatable="false">Order messages.</string>
+    <string name="pref_ordered_default" translatable="false">true</string>
+    <string name="pref_data_protocol_key" translatable="false">Subprotocol</string>
+    <string name="pref_data_protocol_title" translatable="false">Subprotocol.</string>
+    <string name="pref_data_protocol_dlg" translatable="false">Enter subprotocol.</string>
+    <string name="pref_data_protocol_default" translatable="false"></string>
+    <string name="pref_negotiated_key" translatable="false">negotiated_preference</string>
+    <string name="pref_negotiated_title" translatable="false">Negotiated.</string>
+    <string name="pref_negotiated_default" translatable="false">false</string>
+    <string name="pref_max_retransmit_time_ms_key" translatable="false">max_retransmit_time_ms_preference</string>
+    <string name="pref_max_retransmit_time_ms_title" translatable="false">Max delay to retransmit.</string>
+    <string name="pref_max_retransmit_time_ms_dlg" translatable="false">Enter max delay to retransmit (in ms).</string>
+    <string name="pref_max_retransmit_time_ms_default" translatable="false">-1</string>
+    <string name="pref_max_retransmits_key" translatable="false">max_retransmits_preference</string>
+    <string name="pref_max_retransmits_title" translatable="false">Max attempts to retransmit.</string>
+    <string name="pref_max_retransmits_dlg" translatable="false">Enter max attempts to retransmit.</string>
+    <string name="pref_max_retransmits_default" translatable="false">-1</string>
+    <string name="pref_data_id_key" translatable="false">data_id_preference</string>
+    <string name="pref_data_id_title" translatable="false">Data id.</string>
+    <string name="pref_data_id_dlg" translatable="false">Enter data channel id.</string>
+    <string name="pref_data_id_default" translatable="false">-1</string>
+    <string name="pref_miscsettings_key" translatable="false">misc_settings_key</string>
+    <string name="pref_miscsettings_title" translatable="false">Miscellaneous settings.</string>
+    <string name="pref_room_server_url_key" translatable="false">room_server_url_preference</string>
+    <string name="pref_room_server_url_title" translatable="false">Room server URL.</string>
+    <string name="pref_room_server_url_dlg" translatable="false">Enter a room server URL.</string>
+    <string name="pref_room_server_url_default" translatable="false">https://appr.tc</string>
+    <string name="pref_displayhud_key" translatable="false">displayhud_preference</string>
+    <string name="pref_displayhud_title" translatable="false">Display call statistics.</string>
+    <string name="pref_displayhud_dlg" translatable="false">Display call statistics.</string>
+    <string name="pref_displayhud_default" translatable="false">false</string>
+    <string name="pref_tracing_key" translatable="false">tracing_preference</string>
+    <string name="pref_tracing_title" translatable="false">Debug performance tracing.</string>
+    <string name="pref_tracing_dlg" translatable="false">Debug performance tracing.</string>
+    <string name="pref_tracing_default" translatable="false">false</string>
+    <string name="pref_enable_rtceventlog_key" translatable="false">enable_rtceventlog_key</string>
+    <string name="pref_enable_rtceventlog_title" translatable="false">Enable RtcEventLog.</string>
+    <string name="pref_enable_rtceventlog_default" translatable="false">false</string>
+    <string name="pref_use_legacy_audio_device_key" translatable="false">use_legacy_audio_device_key</string>
+    <string name="pref_use_legacy_audio_device_title" translatable="false">Use legacy audio device.</string>
+    <string name="pref_use_legacy_audio_device_default" translatable="false">false</string>
+    <string name="today">اليوم</string>
+    <string name="yesterday">أمس</string>
+    <string name="am_label">ص</string>
+    <string name="pm_label">م</string>
+    <string name="filter_error_message">لم يتم العثور على المستخدم. قم بتغيير خيارات  البحث </string>
+    <string name="no_user_message">لم يتم العثور على المستخدم. حاول مرة أخرى   !</string>
+    <string name="gift_to_gems">لديك %1$s هدية بقيمة (%2$s عملة)</string>
+    <string name="convert_gems">تحويل العملات</string>
+    <string name="general_settings">الإعدادات العامة</string>
+    <string name="privacy">سياسة الخصوصية</string>
+    <string name="account_privacy">خصوصية الحساب</string>
+    <string name="settings_section_account">الحساب</string>
+    <string name="settings_section_activity">النشاط</string>
+    <string name="settings_section_support">الدعم</string>
+    <string name="settings_section_login">تسجيل الدخول</string>
+    <string name="invite_your_friends">ادعُ أصدقاءك</string>
+    <string name="help">مركز المساعدة</string>
+    <string name="help_and_support">المساعدة والدعم</string>
+    <string name="help_support_app_name">VLOP</string>
+    <string name="help_support_heading">نحن هنا لمساعدتك</string>
+    <string name="help_support_welcome">مرحبًا بك في VLOP، يسعدنا انضمامك إلينا.</string>
+    <string name="help_support_card_title">معًا نجعل تجربتك أفضل</string>
+    <string name="help_support_card_desc">لديك سؤال، أو تواجه مشكلة، أو ترغب في مشاركة فكرة؟ يسعد فريق الدعم بالتواصل معك والاستماع إليك.</string>
+    <string name="help_support_questions">الأسئلة والاستفسارات</string>
+    <string name="help_support_technical">المشكلات التقنية</string>
+    <string name="help_support_feedback">الملاحظات والأفكار</string>
+    <string name="help_support_team">فريق الدعم الفني لتطبيق VLOP 💜</string>
+    <string name="help_support_contact_us">تواصل معنا</string>
+    <string name="help_support_opens_email">سيتم فتح تطبيق البريد الإلكتروني</string>
+    <string name="help_support_email_subject">المساعدة والدعم</string>
+    <string name="language">اللغة</string>
+    <string name="name_playlist">تسمية قائمة التشغيل</string>
+    <string name="name_playlist_desc">امنح قائمة التشغيل اسماً إبداعياً يصف أفضل مقاطع الفيديو التي ترغب بإضافتها.</string>
+    <string name="name_playlist_hint">أدخل اسم قائمة التشغيل</string>
+    <string name="playlist_name_count">%1$d/%2$d</string>
+    <string name="playlist_name_required">يرجى إدخال اسم قائمة التشغيل</string>
+    <string name="add_to_playlist">إضافة إلى قائمة التشغيل</string>
+    <string name="add_to_playlist_desc">يمكنك إضافة الفيديوهات العامة فقط، ويمكن أن يكون الفيديو في قائمة تشغيل واحدة فقط في كل مرة.</string>
+    <string name="done_count">تم (%1$d)</string>
+    <string name="playlist_videos_added">تمت إضافة الفيديوهات إلى قائمة التشغيل بنجاح</string>
+    <string name="playlist_title">قائمة التشغيل</string>
+    <string name="view_all_playlists">عرض الكل</string>
+    <string name="no_playlists">لا توجد قوائم تشغيل</string>
+    <string name="playlist_post_number">منشور %1$d</string>
+    <string name="playlist_video_meta">%1$s · %2$s مشاهدة</string>
+    <string name="playlist_views_only">%1$s مشاهدة</string>
+    <string name="edit_playlist">تعديل قائمة التشغيل</string>
+    <string name="change_playlist_name">تغيير اسم قائمة التشغيل</string>
+    <string name="delete_playlist">حذف قائمة التشغيل</string>
+    <string name="remove_videos">إزالة الفيديوهات</string>
+    <string name="add_videos_plus">إضافة فيديوهات</string>
+    <string name="remove_count">إزالة (%1$d)</string>
+    <string name="playlist_videos_removed">تمت إزالة الفيديو من قائمة التشغيل بنجاح</string>
+    <string name="playlist_updated">تم تحديث قائمة التشغيل بنجاح</string>
+    <string name="playlist_deleted">تم حذف قائمة التشغيل بنجاح</string>
+    <string-array name="language_array">
+        <item>الإنجليزية-en</item>
+        <item>العربية-ar</item>
+    </string-array>
+    <string name="message">رسالة</string>
+    <string name="story_not_found">لم يتم العثور على الفيديو</string>
+    <string name="terms_of_use_warning">يرجى الإشارة إلى أنك قد قرأت وتوافق على الشروط والأحكام</string>
+    <string name="max_reached">وصلت إلى الحد الأقصى لعدد الأحرف</string>
+    <string name="not_valid_url">عنوان URL غير صالح</string>
+    <string name="warning_sound">الرجاء اختيار ملف الصوت</string>
+    <string name="post_video_alert">ملاحظة: يجب أن تمتثل مقاطع الفيديو لإرشادات مجتمع \"VLOP\". قد يتم حذف المحتوى المخالف، كما قد تتعرض الحسابات للحظر.</string>
+    <string name="type_your_message">اكتب رسالتك</string>
+    <string name="gems_description">من خلال شراء العملات</string>
+    <string name="exit">خروج</string>
+    <string name="back_button_exit_description">يرجى النقر مرة أخرى للخروج</string>
+    <string name="valid_until">صالحة حتى</string>
+    <string name="one_week_subs">1W</string>
+    <string name="one_month_subs">1M</string>
+    <string name="three_month_subs">3M</string>
+    <string name="six_month_subs">6M</string>
+    <string name="one_year_subs">1y</string>
+    <string name="image">صورة</string>
+    <string name="video">فيديو</string>
+    <string name="enter_your_message">أدخل رسالتك</string>
+    <string name="notification">إشعار</string>
+    <string name="messages">صندوق الوارد</string>
+    <string name="notifications_alerts">الإشعارات</string>
+    <string name="notif_hub_activity_title">النشاط والمتابعون الجدد</string>
+    <string name="notif_hub_activity_subtitle">شاهد الإعجابات والتعليقات والمتابعين الجدد.</string>
+    <string name="notif_hub_system_title">إشعارات النظام</string>
+    <string name="notif_hub_system_subtitle">تحديثات وإعلانات من VLOP.</string>
+    <string name="activity_feed_tab">النشاط</string>
+    <string name="activity_feed_new_followers">متابعون جدد</string>
+    <string name="activity_starts_following_you">%1$s بدأ بمتابعتك</string>
+    <string name="activity_started_following_you_time">بدأ بمتابعتك %1$s</string>
+    <string name="activity_time_now">الآن</string>
+    <string name="activity_new_followers_empty">لم يتم العثور على متابعين جدد</string>
+    <string name="activity_filter_activity">النشاط</string>
+    <string name="activity_filter_all">الكل</string>
+    <string name="activity_filter_like">الإعجابات</string>
+    <string name="activity_filter_gift">الهدايا</string>
+    <string name="activity_filter_comment_like">إعجابات التعليقات</string>
+    <string name="activity_filter_follow">المتابعون</string>
+    <string name="activity_filter_comment">التعليقات</string>
+    <string name="activity_filter_reply">الردود</string>
+    <string name="activity_filter_mention">الإشارات</string>
+    <string name="activity_filter_post">المنشورات</string>
+    <string name="activity_filter_moderation">الإشراف</string>
+    <string name="activity_filter_repost">إعادة النشر</string>
+    <string name="activity_empty">لا توجد إشعارات</string>
+    <string name="comment_reactions_title">التفاعلات (%1$s)</string>
+    <string name="comment_reactions_empty">لا توجد تفاعلات بعد</string>
+    <string name="system">النظام</string>
+    <string name="advertisements">الإعلانات</string>
+    <string name="chat">محادثة</string>
+    <string name="notify_if_anyone_follows">إشعار ما إذا كان أي شخص يتابعك</string>
+    <string name="poor_internet_connection">اتصال الإنترنت ضعيف</string>
+    <string name="calling">الاتصال ...</string>
+    <string name="call_ended">المكالمة انتهت</string>
+    <string name="call_cancelled">تم إلغاء المكالمة</string>
+    <string name="clear_chat">مسح محتوى الدردشة</string>
+    <string name="block">حظر</string>
+    <string name="unblock">الغاء الحظر</string>
+    <string name="money">مال</string>
+    <string name="logout">تسجيل خروج</string>
+    <string name="logged_out_successfully">تم تسجيل الخروج بنجاح</string>
+    <string name="typing">الكتابة ...</string>
+    <string name="recording">تسجيل…</string>
+    <string name="online">متصل</string>
+    <string name="active_now">نشط الآن</string>
+    <string name="offline">غير متصل</string>
+    <string name="chat_user_stats_one">%1$s يتابع · %2$s متابع</string>
+    <string name="chat_user_stats_many">%1$s يتابع · %2$s متابعون</string>
+    <string name="unblock_description">إلغاء حظر المستخدم</string>
+    <string name="referral_code_copied">تم نسخ رمز الإحالة إلى الحافظة</string>
+    <string name="gems_added_to_your_account">تم إضافة العملات إلى حسابك</string>
+    <string name="video_time">الفيديو سيكون متاحا في</string>
+    <string name="last_seen_at">المشاهدات الأخيرة   </string>
+    <string name="contact_admin_desc">سيتم تفعيل حسابك خلال 24 ساعة. لمزيد من المعلومات، يُرجى التواصل مع الإدارة.</string>
+    <string name="unblocked_successfully">تم إلغاء حظر المستخدم بنجاح</string>
+    <string name="user_blocked_successfully">تم حظر المستخدم بنجاح</string>
+    <string name="you_dont_have_any_gifts">آسف! ليس لديك أي هدايا</string>
+    <string name="mutual_followers_can_make_a_call">فقط المتابعين المشتركين يمكنهم إجراء مكالمات</string>
+    <string name="profile_image_updated">تحديث صورة الملف الشخصي </string>
+    <string name="team">فريق</string>
+    <string name="contact_us">اتصل بنا</string>
+    <string name="missed_call_at">مكالمة فائتة في</string>
+    <string name="missed_call">مكالمة فائتة</string>
+    <string name="convert_money_error_desc">الخيار غير متوفر الآن</string>
+    <string name="convert_gifts_to_gems_desc">هل أنت متأكد أنك تريد تحويل الهدايا إلى عملات؟</string>
+    <string name="convert_gifts_to_money_desc">هل تريد إرسال طلب السحب إلى الإدارة؟</string>
+    <string name="yes">نعم</string>
+    <string name="uploading">تحميل ...</string>
+    <string name="convert_money">سحب المال</string>
+    <string name="something_went_wrong">هناك خطأ ما</string>
+    <string name="search_for_users">البحث عن المستخدمين</string>
+    <string name="search_for_videos">البحث عن الفيديوهات</string>
+    <string name="search_for_sounds">البحث عن الأصوات</string>
+    <string name="broadcast">برودكاست</string>
+    <string name="people">الناس</string>
+    <string name="no_videos">لاتوجد مقاطع فيديو</string>
+    <string name="no_sound">لا توجد أصوات</string>
+    <string name="live">بث مباشر</string>
+    <string name="linkCopied">تم نسخ الرابط إلى الحافظة</string>
+    <string name="search_user">المستخدمون</string>
+    <string name="search_video">الفيديوهات </string>
+    <string name="search_sound">اصوات</string>
+    <string name="search_places">الأماكن</string>
+    <string name="search_for_places">ابحث عن الأماكن</string>
+    <string name="no_places">لم يتم العثور على أماكن</string>
+    <string name="get_directions">الحصول على الاتجاهات</string>
+    <string name="open_in_google_maps">فتح في خرائط Google</string>
+    <string name="copy_address">نسخ العنوان</string>
+    <string name="address_copied">تم نسخ العنوان</string>
+    <string name="search_hashtag">الوسوم</string>
+    <string name="search_photos">الصور</string>
+    <string name="search_for_photos">البحث عن الصور</string>
+    <string name="no_photos_found">لا توجد صور</string>
+    <string name="time_just_now_new">الآن</string>
+    <string name="time_just_now">الآن</string>
+    <string name="time_ago_seconds">قبل %d ثانية</string>
+    <string name="time_ago_minute">1 م</string>
+    <string name="time_ago_minutes">قبل %d دقيقة</string>
+    <string name="time_ago_hour">1 ح</string>
+    <string name="time_ago_hours">قبل %d ساعة</string>
+    <string name="time_ago_day">1 د</string>
+    <string name="time_ago_days">قبل %d يوم</string>
+    <string name="time_ago_month">1 م</string>
+    <string name="time_ago_months">قبل %d شهر</string>
+    <string name="time_ago_year">1 ذ</string>
+    <string name="time_ago_years">قبل %d سنة</string>
+    <string name="search">بحث</string>
+    <string name="my_videos"> فيديوهاتي  </string>
+    <string name="msg_please_wait">انتظر من فضلك</string>
+    <string name="processing">	جارٍ المعالجة...</string>
+    <string name="videos"> الفيديو</string>
+    <string name="invite_description">هل جرّبت %1$s حتى الآن؟ سجّل واحصل على عملات مجانية! نزّل التطبيق من هنا:
+
+%2$s</string>
+    <string name="share_link">شارك الرابط</string>
+    <string name="share_profile_message">مرحباً، تفضل بزيارة ملفي ---> %s</string>
+    <string name="share_preview_title">%1$s · %2$s</string>
+    <string name="share_broadcast">مشاركة البث</string>
+    <string name="no_broadcast_found">   لم يتم العثور على فيديو     </string>
+    <string name="no_live_streams">لا توجد بثوث مباشرة</string>
+    <string name="no_data_found">لاتوجد بيانات</string>
+    <string name="no_user">لا يوجد مستخدم</string>
+    <string name="comments">التعليقات</string>
+    <string name="comment_filter">تصفية التعليقات</string>
+    <string name="comment_filter_top">الأفضل</string>
+    <string name="comment_filter_newest">الأحدث</string>
+    <string name="comment_filter_media">بها صور</string>
+    <string name="comment_filter_creator">من المبدع</string>
+    <string name="search_comments">ابحث في التعليقات</string>
+    <string name="reply">رد</string>
+    <string name="creator">المنشئ</string>
+    <string name="pin_comment">تثبيت</string>
+    <string name="unpin_comment">إلغاء التثبيت</string>
+    <string name="pin_video">تثبيت</string>
+    <string name="unpin_video">إلغاء التثبيت</string>
+    <string name="report_comment">إبلاغ</string>
+    <string name="block_comment">حظر</string>
+    <string name="copy">نسخ</string>
+    <string name="forward">إعادة توجيه</string>
+    <string name="message_copied">تم نسخ الرسالة</string>
+    <string name="view_n_replies">عرض %d ردود</string>
+    <string name="hide_replies">إخفاء الردود</string>
+    <string name="edited">تم التعديل</string>
+    <string name="h">ح</string>
+    <string name="m">م</string>
+    <string name="s">س</string>
+    <string name="k">ك</string>
+    <string name="one_week">أسبوع 1</string>
+    <string name="one_month">1 شهر</string>
+    <string name="three_months">3 اشهر</string>
+    <string name="six_months">6 اشهر</string>
+    <string name="one_year">1 سنة</string>
+    <string name="security">الأمان</string>
+    <string name="authentication_required">يلزم التحقق من الهوية</string>
+    <string name="password">كلمة المرور</string>
+    <string name="fingerprint_not_recognized">البصمة غير مطابقة    </string>
+    <string name="app_locked">مقفل</string>
+    <string name="touch_the_fingerprint_sensor">المس مستشعر البصمات</string>
+    <string name="my_qr_code">رمز QR الخاص بي</string>
+    <string name="qr_connect_friends">تواصل واستمتع مع الأصدقاء على VLOP</string>
+    <string name="save_qr">حفظ رمز QR</string>
+    <string name="qr_saved_to_gallery">تم حفظ بطاقة QR في المعرض</string>
+    <string name="qr_scan_title">مسح</string>
+    <string name="qr_scan_hint">امسح رمز QR الخاص بصديقك للتواصل</string>
+    <string name="invalid_qr_code">رمز QR غير صالح</string>
+    <string name="could_not_read_image">تعذر قراءة الصورة</string>
+    <string name="camera_permission_denied">تم رفض إذن الكاميرا</string>
+    <string name="share">مشاركة</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="discover">اكتشف</string>
+    <string name="my_gifts">هداياي</string>
+    <string name="gift_ranking">ترتيب المُهدين</string>
+    <string name="top_creators_ranking">ترتيب المبدعين</string>
+    <string name="levels">المستويات</string>
+    <string name="levels_range_1_9">المستوى 1 - المستوى 9</string>
+    <string name="levels_range_10_19">المستوى 10 - المستوى 19</string>
+    <string name="levels_range_20_29">المستوى 20 - المستوى 29</string>
+    <string name="levels_range_30_39">المستوى 30 - المستوى 39</string>
+    <string name="levels_range_40_49">المستوى 40 - المستوى 49</string>
+    <string name="levels_range_50_59">المستوى 50 - المستوى 59</string>
+    <string name="levels_activate_hint">أرسل هدية لتفعيل مستوى المُهدي والمكافآت</string>
+    <string name="levels_personas">الشخصيات</string>
+    <string name="levels_persona_enigma">إنيغما</string>
+    <string name="levels_persona_guardian">الحارس</string>
+    <string name="levels_save_50">وفر 50%</string>
+    <string name="levels_new">جديد</string>
+    <string name="levels_rewards">المكافآت</string>
+    <string name="levels_locked">مقفل</string>
+    <string name="levels_gifter_badge">شارة المُهدي</string>
+    <string name="levels_view_more_rewards">عرض المزيد من المكافآت</string>
+    <string name="hourly_ranking">التصنيف بالساعة</string>
+    <string name="weekly_ranking">التصنيف الأسبوعي</string>
+    <string name="monthly_ranking">التصنيف الشهري</string>
+    <string name="rank_tab_hourly">ساعي</string>
+    <string name="rank_tab_weekly">أسبوعي</string>
+    <string name="rank_tab_monthly">شهري</string>
+    <string name="rank_subtitle_hourly">أفضل المبدعين في هذه الساعة</string>
+    <string name="rank_subtitle_weekly">أفضل المبدعين هذا الأسبوع</string>
+    <string name="rank_subtitle_monthly">أساطير آخر 30 يوماً</string>
+    <string name="rank_refresh_in">التحديث خلال: %1$s</string>
+    <string name="rank_gifts_count">%1$d هدايا</string>
+    <string name="rank_empty_gifters">لا يوجد مُهدون على اللوحة بعد. أرسل هدايا لتدخل الترتيب!</string>
+    <string name="rank_empty_creators">لا يوجد مبدعون على اللوحة بعد. استلم هدايا لتدخل الترتيب!</string>
+    <string name="rank_badge_1st">1ST</string>
+    <string name="rank_badge_2nd">2ND</string>
+    <string name="rank_badge_3rd">3RD</string>
+    <string name="rank_status_active">نشط الآن</string>
+    <string name="rank_status_offline">غير متصل</string>
+    <string name="rank_status_chatting">يتصفح</string>
+    <string name="gallery">معرض الصور</string>
+    <string name="touch_fingerprint_description">استخدم البصمة للدخول الآمن </string>
+    <string name="cancel">إلغاء</string>
+    <string name="date_picker_ok">موافق</string>
+    <string name="date_picker_cancel">إلغاء</string>
+    <string name="blocked_list">قائمة الحظر</string>
+    <string name="no_user_you_blocked_yet">  لا يوجد مستخدم قمت بحظره حتى الآن</string>
+    <string name="too_many_attempts">محاولات كثيرة! حاول   مرة أخرى !</string>
+    <string name="unable_to_verify">غير قادر على التحقق</string>
+    <string name="rate_dialog_title">هل تستمتع باستخدام %1$s؟</string>
+    <string name="rate_dialog_message">اضغط على النجوم لتقييم التطبيق على Google Play</string>
+    <string name="rate_dialog_ok">قيمنا الآن</string>
+    <string name="rate_dialog_cancel">ذكرني لاحقا</string>
+    <string name="rate_dialog_no">ليس الآن</string>
+    <string name="hashtag">الهشتاق</string>
+    <string name="views">الآراء</string>
+    <string name="select_atleast_one_user">اختر مستخدمًا واحدًا على الأقل</string>
+    <string name="popular_countries">الدول الشائعة</string>
+    <string name="trending_hashtag">الهاشتاقات الرائجة</string>
+    <string name="hash_symbol" translatable="false">#</string>
+    <string name="at_symbol" translatable="false">\@</string>
+    <string name="shared_a_stream">شارك في البث</string>
+    <string name="stream_share_description"><![CDATA[فيديو مشترك. انقر هنا لمشاهدة -> ]]></string>
+    <string name="camera">الكاميرا</string>
+    <string name="unblock_call_description">قم بإلغاء حظر المستخدم لإجراء مكالمة</string>
+    <string name="search_for_hashtag">ابحث عن الهاشتاق</string>
+    <string name="no_hashtags">لم يتم العثور على وسوم</string>
+    <string name="allow_pop_up_window">السماح للنافذة  </string>
+    <string name="pop_up_permission_description">السماح للمكالمات الواردة حتى لو لم يكن التطبيق في الخلفية</string>
+    <string name="don_t_ask_again">لا تسأل مرة أخرى</string>
+    <string name="allow">السماح</string>
+    <string name="deny">رفض</string>
+    <string name="no_mutual_description">لا يوجد متابعون مشتركون. اجعل المتابعة متبادلة لمشاركة بث مباشر خاص</string>
+    <string name="no_stream_found">لم يتم العثور على بث</string>
+    <string name="who_can_view">من يمكنه مشاهدة فيديوهاتي؟</string>
+    <string name="settings_everyone">الجميع</string>
+    <string name="settings_Fans">المتابعين</string>
+    <string name="settings_Off">عن</string>
+    <string name="notification_empty">لا توجد إشعارات</string>
+    <string name="edit_loading_text">تحميل ...</string>
+    <string name="editor_error">خطأ</string>
+    <string name="editor_error_msg">خطأ</string>
+    <string name="application_permission">أذونات التطبيق</string>
+    <string name="permission_description">يحتاج الاذن بالوصول لمكتبة الموسيقى الخاصة بك من أجل استخدام وظائف التطبيق بشكل صحيح</string>
+    <string name="editor_back_dialog_title">اختر إجراء</string>
+    <string name="editor_back_dialog_discard">ينبذ</string>
+    <string name="editor_back_dialog_cancel">يلغي</string>
+    <string name="alert_audio_crop">يرجى تقليل مدة الأغنية إلى %1$s ثانية</string>
+    <string name="almost_done">يكاد ينتهي...</string>
+    <string name="saved_to_gallery_filename">تم الحفظ في %1$s</string>
+    <string name="video_saved_to_gallery">تم حفظ الفيديو إلى المعرض</string>
+    <string name="cannot_save_to_gallery">لا يمكن الحفظ إلى المعرض</string>
+    <string name="video_will_save_in_gallery">سيتم حفظ الفيديو إلى المعرض</string>
+    <string name="prime_description">تتيح العضوية المميزة للمستخدم المطابقة بشكل أسرع والحصول على خصومات للعملات </string>
+    <string name="file_provider_authority" translatable="false">com.app.alhawanajd.fileprovider</string>
+    <string name="prime_alert">كن عضوًا رئيسيًا لاستخدام هذه الميزة</string>
+    <string name="gift_to_cash_no">لديك %1$s هدية</string>
+    <string name="gift_to_cash_not_enough">ليس لديك هدايا كافية</string>
+    <string name="update_paypal_id">قم بتحديث معرف PayPal الخاص بك</string>
+    <string name="slide_to_cancel">شريحة لإلغاء</string>
+    <string name="file_not_found">لم يتم العثور على الملف</string>
+    <string name="audio_length_error">خطأ في الصوت</string>
+    <string name="hold_audio"> إيقاف مؤقت للصوت</string>
+    <string name="audio">صوتي</string>
+    <string name="gif">صور متحركة</string>
+    <string name="translate">يترجم</string>
+    <string name="google_api_key_" translatable="false">My_api_key</string>
+    <string name="allow_pop_up_tecno">التطبيقات المحمية</string>
+    <string name="pop_up_permission_tecno">يتطلب تطبيق VLOP السماح له بالعمل في الخلفية من خلال التطبيقات المحمية.</string>
+    <string name="allow_pop_up_autostart_tecno">تمكين  تلقائي</string>
+    <string name="allow_pop_up_autostart_subtitle_tecno">لفتح التطبيق عندما يتم خلفية</string>
+    <string name="pop_up_permission_autostart_tecno_step1">الخطوة 1: انقر على مربع الأدوات.</string>
+    <string name="pop_up_permission_autostart_tecno_step2">الخطوة 2: انقر على مدير التشغيل التلقائي.</string>
+    <string name="pop_up_permission_autostart_tecno_step3">الخطوة 3: فعّل VLOP</string>
+    <string name="connecting">توصيل…</string>
+    <string name="video_deleted">تم حذف الفيديو</string>
+    <string name="no_categories">لاتوجد فئات</string>
+    <string name="category">فئة</string>
+    <string name="audio_warning">تنسيق ملف الصوت غير مدعوم</string>
+    <string name="loading">تحميل...!</string>
+    <string name="popular_creators">المبدعين المشهورين</string>
+    <string name="view_all">اظهار الكل</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="bookmark">المفضلة </string>
+    <string name="txt_trimming_video">معالجة الفيديو ...</string>
+    <string name="txt_done">منتهي</string>
+    <string name="txt_cancel">يلغي</string>
+    <string name="txt_edt_video">تحرير الفيديو</string>
+    <string name="txt_smaller">يجب أن يكون الفيديو أصغر من</string>
+    <string name="open_file_location">افتح مكان الملف؟</string>
+    <string name="txt_failed_to_trim">فشل في تقليص</string>
+    <string name="video_should_less_than_seconds">يجب ألا تزيد مدة الفيديو عن %d ثانية</string>
+    <string name="view">منظر</string>
+    <string name="more">المزيد</string>
+    <string name="audio_category">اختر فئة المنشور</string>
+    <string name="select_audio_category">اختر فئة المنشور</string>
+    <string name="downloading">جارى التحميل</string>
+    <string name="accept_author">التاكد من الحصول على  الموافقة  .</string>
+    <string name="original_audio_by">الصوت الأصلي بواسطة</string>
+    <string name="by">بواسطة</string>
+    <string name="subscribed_successfully">تم الاشتراك بنجاح</string>
+    <string name="none">لا أحد</string>
+    <string name="download_successfully">تم تنزيله بنجاح</string>
+    <string name="download_in_progress">جاري التنزيل </string>
+    <string name="hello_blank_fragment">مرحبا  </string>
+    <string name="video_not_uploaded">لم يتم تحميل الفيديو</string>
+    <string name="call">اتصل</string>
+    <string name="my_profile">الملف الشخصي</string>
+    <string name="read_more">المزيد</string>
+    <string name="read_less">أقل</string>
+    <string name="package_empty_description">لم تتم إلإضافة </string>
+    <string name="all">الجميع</string>
+    <string name="use_audio_description">السماح لاستخدام صوتك </string>
+    <string name="audio_record_permission_error">لا يمكن تسجيل الصوت ، يرجى تمكين الأذونات في إعدادات التطبيق</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="video_not_found">لم يتم العثور على الفيديو</string>
+    <string name="audio_not_found">لم يتم العثور على ملف صوتي</string>
+    <string name="no_audio_description">لايوجد صوت</string>
+    <string name="unable_to_reach_server">غير قادر على الوصول إلى الخادم</string>
+    <string name="already_tagged">تم ذكر هذا الحساب بالفغل  !</string>
+    <string name="delete">حذف</string>
+    <string name="delete_for_everyone">حذف للجميع</string>
+    <string name="unsend">إلغاء الإرسال</string>
+    <string name="delete_for_me">حذف لدي</string>
+    <string name="delete_video_description">هل أنت متأكد من حذف هذا الفيديو؟ لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="video_deleted_successfully">تم حذف الفيديو بنجاح</string>
+    <string name="edit">تعديل</string>
+    <string name="every_one">الجميع</string>
+    <string name="only_me">انا فقط</string>
+    <string name="video_updated_successfully">تم تحديث الفيديو بنجاح</string>
+    <string name="authorize_content">أنا مخوّل بتحميل هذا المحتوى</string>
+    <string name="authorized">مخوّل</string>
+    <string name="confirm_ownership">تأكيد الملكية</string>
+    <string name="confirm">تأكيد</string>
+    <string name="audio_disabled_description">تم تعطيل الصوت من قبل المستخدم</string>
+    <string name="delete_account">حذف الحساب</string>
+    <string name="really_want_del_acc">هل أنت متأكد من حذف الحساب؟</string>
+    <string name="delete_acc_successfully">تم حذف الحساب بنجاح</string>
+    <string name="response_del_acc">لقد تم حذف حسابك. للحصول على تفاصيل ، يرجى الاتصال بالادراة.</string>
+    <string name="notification_del_acc">تم حذف حساب المستخدم هذا</string>
+    <string name="deactive_admin">تملي هذا الحساب بواسطة المسؤول</string>
+    <string name="my_video">الفيديو الخاص بي</string>
+    <string name="really_remove_from_list">هل تريد حقًا إزالة الفيديو من القائمة؟</string>
+    <string name="live_streams">البث المباشر</string>
+    <string name="using_video_capture"> استخدم التقاط الفيديو؟</string>
+    <string name="back_camera">الكاميرا الخلفية</string>
+    <string name="capture_setting">إعداد الالتقاط</string>
+    <string name="rear_camera">الكاميرا الخلفية</string>
+    <string name="stop_broadcasting">إيقاف البث</string>
+    <string name="broadcast_details">تفاصيل البث</string>
+    <string name="hide_chat">إخفاء الدردشة</string>
+    <string name="report_broadcast">ابلاغ عن البرودكاست</string>
+    <string name="delete_broadcast">حذف البث</string>
+    <string name="really_delete_video">هل أنت متأكد من حذف الفيديو؟</string>
+    <string name="total_viewers">إجمالي المشاهدين</string>
+    <string name="duration">المدة</string>
+    <string name="total_likes">إجمالي الإعجابات</string>
+    <string name="likes">الإعجابات</string>
+    <string name="live_viewers">المشاهدين للبث</string>
+    <string name="double_tap_to_flip_camera">انقر مرتين لقلب الكاميرا</string>
+    <string name="you_are_now">انت الآن</string>
+    <string name="your_broadcast_deactivated_by_admin">تم حظر البث الخاص بك بواسطة الادارة</string>
+    <string name="stop_publish_description">هل تريد حقًا التوقف عن النشر؟</string>
+    <string name="camera_not_running_properly">الكاميرا لا تعمل بشكل صحيح</string>
+    <string name="streaming_not_finished">لا يمكنك البث بسبب سرعة الإنترنت البطيئة</string>
+    <string name="oopps_shouldnt_happen">عذرًا، لا يُفترض أن يحدث هذا</string>
+    <string name="broadcast_connection_lost">يضيع الاتصال بخادم الوسائط</string>
+    <string name="low_bandwidth">سرعة الشبكة بطيئة.  .</string>
+    <string name="not_eligible_for_broadcast">جهازك غير مؤهل للبث.    .</string>
+    <string name="no_network_connectivity">أنت غير متصل بأي شبكة. الرجاء الاتصال بالإنترنت</string>
+    <string name="stop">قف</string>
+    <string name="permission_is_required">مطلوب إذن الكاميرا والميكروفون لتشغيل هذا التطبيق</string>
+    <string name="permission">إذن</string>
+    <string name="app_doesnot_work_without_permissions">التطبيق لا يعمل بدون أذونات. يرجى إعطاء الكاميرا وتسجيل إذن الصوت على إعدادات التطبيق</string>
+    <string name="first_call_open_camera">افتح الكاميرا عند إجراء أول مكالمة</string>
+    <string name="only_one_camera_exists">توجد كاميرا واحدة فقط في هذا الجهاز</string>
+    <string name="camera_permission_is_required">مطلوب إذن الكاميرا لتشغيل هذا التطبيق</string>
+    <string name="microphone_permission_is_required">مطلوب إذن الميكروفون لتشغيل هذا التطبيق</string>
+    <string name="your_stream_end_description">تم الانتهاء من البث الخاص بك الآن</string>
+    <string name="stream_end_description">انتهى البث الآن</string>
+    <string name="enter_comments">أدخل التعليقات</string>
+    <string name="error_querying_decoders">غير قادر على استعلام وحدة فك ترميز الأجهزة</string>
+    <string name="tips2">نصيحة: تأكد من البث لبضع دقائق على الأقل لتسهيل على الناس العثور عليك.</string>
+    <string name="undo_report_broadcast">تراجع البث التقرير</string>
+    <string name="initializing">جار تهيئة...</string>
+    <string name="something_wrong">حدث خطأ</string>
+    <string name="reported_successfully">تم التبليغ بنجاح</string>
+    <string name="what_s_happening">ماذا يحدث</string>
+    <string name="go_live">بدء البث</string>
+    <string name="tips">نصيحة: اكتب عنوانًا قبل أن تبدأ البث الخاص بك وشارك أشخاصًا لهم نفس الاهتمامات!</string>
+    <string name="read_phone_state_permission_forandroid12">يرجى تمكين إذن الجهاز القريب على جهازك للتيار المباشر</string>
+    <string name="delete_this_video">هل أنت متأكد من أنك تريد حذف هذا الفيديو؟ لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="need_permission_to_access">نحن بحاجة إلى إذن للوصول!</string>
+    <string name="need_publish_permission_to_access">نحتاج إلى كاميرا ، ميكروفون ، إذن القريب للوصول!</string>
+    <string name="need_chat_permission_to_access">نحتاج إلى كاميرا وصور وإذن بالفيديو للوصول!</string>
+    <string name="need_video_permission_to_access">نحتاج إلى كاميرا وصور ومقاطع فيديو وميكروفون وموسيقى وأذن للصوت للوصول!</string>
+    <string name="need_plus_permission_to_access">نحتاج إلى إذن للتسجيل والمعرض</string>
+    <string name="need_permission_to_notify_access">نحن بحاجة إلى إذن  للوصول!</string>
+    <string name="empty" translatable="false"></string>
+    <string name="Account_block">تم حظر الحساب</string>
+    <string name="image_not_support">ملف الصورة غير مدعوم ، اختر الفيديو</string>
+    <string name="reachlimt">أنت تصل إلى الحد ..</string>
+    <string name="upload_pic_from">تحميل الصورة من</string>
+    <string name="network_error">تعذّر الاتصال بالشبكة</string>
+    <string name="auth_text">أكد هذا من إبداعك !! هذا النص تدار من لوحة الادارة</string>
+    <string name="Optim_text">تحسين ....</string>
+    <string name="stream_joined">انضم</string>
+    <string name="success_report">تم الإبلاغ بنجاح</string>
+    <string name="success_unreport">تم التراجع عن التبليغ بنجاح</string>
+    <string name="fav_success">تمت الإضافة إلى المفضلة بنجاح</string>
+    <string name="fav_unsuccess">تم إلغاء الإضافة إلى المفضلة بنجاح</string>
+    <string name="reportt_success_alert">شكرًا! تم تسجيل تقريرك بنجاح.</string>
+    <string name="undo_reportt_successfully">تراجع عن التقرير بنجاح</string>
+    <string name="privacy_friends">أصدقاء</string>
+    <string name="privacy_off">عن</string>
+    <string name="text_request_send">تم إرسال الطلب، بانتظار الموافقة</string>
+    <string name="text_send">إرسال</string>
+    <string name="text_gift_name">اسم الهدية</string>
+    <string name="text_send_new">إرسال</string>
+    <string name="recharge">إعادة الشحن</string>
+    <string name="text_select_gift">يرجى اختيار الهدية</string>
+    <string name="request_send_successfully">تم إرسال الطلب بنجاح!</string>
+    <string name="text_req_send">تم إرسال الطلب</string>
+    <string name="permission_explain_camera">يجب الوصول إلى الكاميرا لبدء البث المباشر.</string>
+    <string name="permission_explain_mic">يجب الوصول إلى الميكروفون لبدء البث المباشر.</string>
+    <string name="permission_explain_other">يلزم الوصول إلى ملفات الصوت والفيديو</string>
+    <string name="permission_explain_camera_mic">يجب أن يكون لديك حق الوصول إلى الكاميرا والميكروفون لبدء البث المباشر.</string>
+    <string name="permission_explain_camera_storage">يلزم السماح بالوصول إلى الكاميرا ومساحة التخزين.</string>
+    <string name="settings_camera">يرجى الانتقال إلى إعدادات النظام للسماح بالوصول إلى الكاميرا. </string>
+    <string name="settings_location">يرجى الانتقال إلى إعدادات النظام للسماح بالوصول إلى الموقع.</string>
+    <string name="settings_mic">يرجى الانتقال إلى إعدادات النظام للسماح بالوصول إلى الميكروفون.</string>
+    <string name="settings_camera_mic">يرجى الانتقال إلى إعدادات النظام للسماح بالوصول إلى الكاميرا والميكروفون.</string>
+    <string name="txt_add_comment">أضف تعليقا</string>
+    <string name="txt_multilive">بث مباشر متعدد</string>
+    <string name="txt_plushost">+ مضيف</string>
+    <string name="text_live_viewers">المشاهدين للبث</string>
+    <string name="switch_live">تبديل البث المباشر</string>
+    <string name="text_sub">انقر على الزر أدناه لبدء البث المباشر أو لزيادة مدة مقاطع الفيديو التي ترفعها.</string>
+    <string name="followers">المتابعين</string>
+    <string name="reject">رفض</string>
+    <string name="emailaddress">بريد إلكتروني</string>
+    <string name="enter_your_mail">أدخل بريدك الإلكتروني</string>
+    <string name="enter_email_hint">أدخل عنوان البريد الإلكتروني</string>
+    <string name="enter_your_name">أدخل اسمك</string>
+    <string name="enter_username_hint">اسم المستخدم</string>
+    <string name="clear_text">مسح النص</string>
+    <string name="validation_status">حالة التحقق</string>
+    <string name="mobile_number_description">سيتم استخدامه للتحقق من الحساب والأمان.</string>
+    <string name="enter_your_mobile_number">أدخل رقم جوالك</string>
+    <string name="select_your_gender">اختر جنسك.</string>
+    <string name="enter_your_gender">أدخل جنسك</string>
+    <string name="dob_description">سيتم استخدام تاريخ ميلادك للتحقق من عمرك.</string>
+    <string name="select_your_date_of_birth">اختر تاريخ ميلادك</string>
+    <string name="bio_edit_hint">اكتب وصفًا قصيرًا عن نفسك أو عن حسابك</string>
+    <string name="mobile_number_cannot_be_empty">لا يمكن أن يكون رقم الجوال فارغًا.</string>
+    <string name="gender_cannot_be_empty">لا يمكن أن يكون الجنس فارغًا.</string>
+    <string name="dob_cannot_be_empty">لا يمكن أن يكون تاريخ الميلاد فارغًا.</string>
+    <string name="paypal_id_cannot_be_empty">لا يمكن أن يكون معرف PayPal فارغًا.</string>
+    <string name="failed_to_update_profile">فشل تحديث الملف الشخصي.</string>
+    <string name="network_error_prefix">خطأ في الشبكة: %1$s</string>
+    <string name="back">رجوع</string>
+    <string name="please_select_media">يرجى اختيار ملف وسائط</string>
+    <string name="edit_profile">تحرير الملف الشخصي</string>
+    <string name="choose_your_interests">اختر اهتماماتك</string>
+    <string name="user_name">اسم المستخدم</string>
+    <string name="options">الخيارات</string>
+    <string name="liveaudioroom_you">أنت</string>
+    <string name="liveaudioroom_speaker">المتحدث</string>
+    <string name="liveaudioroom_host">المضيف</string>
+    <string name="ok">نعم</string>
+    <string name="zego_video_call">مكالمة فيديو ZEGO</string>
+    <string name="zego_voice_call">مكالمة صوتية ZEGO</string>
+    <string name="add_new_user">إضافة مستخدم جديد</string>
+    <string name="email_required">البريد الإلكتروني مطلوب</string>
+    <string name="invalid_email">يرجى إدخال بريد إلكتروني صحيح</string>
+    <string name="phone_required">رقم الهاتف مطلوب</string>
+    <string name="profile">الملف الشخصي</string>
+    <string name="login_to_see_video">قم بتسجيل الدخول لمشاهدة الفيديو</string>
+    <string name="username_notes_1">* يجب أن يتكون من حروف إنجليزية صغيرة فقط (a–z)</string>
+    <string name="username_note_2">* يمكن أن يحتوي على أرقام (0–9)</string>
+    <string name="username_note_3">* لا يُسمح بالمسافات أو الرموز الخاصة</string>
+    <string name="invite_to_join_live">دعوة للانضمام إلى البث المباشر</string>
+    <string name="decline">انخفاض</string>
+    <string name="accept">قبول</string>
+    <string name="success_turn_on_kickout">تم طرد المستخدم بنجاح.</string>
+    <string name="success_turn_on_kickin">تتم تسجيل المستخدم بنجاح..</string>
+    <string name="stream_block_alert">لقد حظرك المُضيف. لم يعد بإمكانك مشاهدة هذه الجلسة المباشرة أو التفاعل معها.</string>
+    <string name="stream_kickOut_aleart">لقد تم حظرك من قِبل المُضيف. لا يُمكنك مُشاهدة البث المُباشر.</string>
+    <string name="are_you_sure_wantto_unblock">هل أنت متأكد أنك تريد إلغاء حظر هذا المستخدم؟</string>
+    <string name="are_you_sure_wantto_block">هل أنت متأكد من رغبتك في حظر هذا المستخدم؟ لن يتمكن من الدردشة معك أو التفاعل معك أثناء البث.</string>
+    <string name="are_you_sure_wantto_kickout">هل أنت متأكد من رغبتك في طرد هذا المستخدم؟ لن يتمكن من الدردشة معك أو التفاعل معك أثناء البث.</string>
+    <string name="are_you_sure_wantto_kickin">هل أنت متأكد أنك تريد طرد المستخدم؟.</string>
+    <string name="watch_live_new">مشاهدة مباشرة</string>
+    <string name="make_as_moderator">تعيين كمشرف</string>
+    <string name="remove_moderator">إزالة كمشرف</string>
+    <string name="modulators_users">المستخدمون المشرفون</string>
+    <string name="remove_modulator_title">إزالة المشرف</string>
+    <string name="remove_modulator_message">هل أنت متأكد أنك تريد إزالة هذا المستخدم كمشرف؟</string>
+    <string name="string_materators">المشرفون</string>
+    <string name="string_add_materators">إضافة المشرفين</string>
+    <string name="string_remove">يزيل</string>
+    <string name="string_kickin">ركلة في</string>
+    <string name="voice_filters">مرشحات الصوت</string>
+    <string name="string_voice_filters">أصوات</string>
+    <string name="voice_effect_none">بدون</string>
+    <string name="voice_effect_men_to_child">رجل إلى طفل</string>
+    <string name="voice_effect_men_to_women">رجل إلى امرأة</string>
+    <string name="voice_effect_women_to_child">امرأة إلى طفل</string>
+    <string name="voice_effect_women_to_men">امرأة إلى رجل</string>
+    <string name="voice_effect_foreigner">أجنبي</string>
+    <string name="voice_effect_optimus_prime">أوبتيموس برايم</string>
+    <string name="voice_effect_android">أندرويد</string>
+    <string name="voice_effect_minions">المينيونز</string>
+    <string name="voice_effect_sunshine">أشعة الشمس</string>
+    <string name="voice_effect_ethereal">سماوي</string>
+    <string name="voice_effect_magnetic_male">رجل جذاب</string>
+    <string name="voice_effect_fresh_female">امرأة منعشة</string>
+    <string name="select_one_gifter">حدد مستخدمًا واحدًا لإرسال هدية</string>
+    <string name="premium_color">ألوان مميزة</string>
+    <string name="game_rewards1">إجمالي مكافآت اللعبة</string>
+    <string name="invite">دعوة</string>
+    <string name="submit">يُقدِّم</string>
+    <string name="select_reason">يرجى تحديد السبب</string>
+    <string name="add_topic">إضافة موضوع</string>
+    <string name="add_a_topic">أضف موضوعا</string>
+    <string name="continue_your_live_journey_and_get_the_full_live_experience">استمر في رحلتك المباشرة واحصل على التجربة المباشرة الكاملة</string>
+    <string name="mic">ميكروفون</string>
+    <string name="live_center">مركز لايف</string>
+    <string name="go_live_privacy">بدء البث</string>
+    <string name="public_live">بث مباشر عام</string>
+    <string name="private_live">بث مباشر خاص</string>
+    <string name="text_live_video">فيديو مباشر</string>
+    <string name="live_welcome_msg">مرحبًا بكم في البث المباشر VLOP. استمتعوا برسائل ممتعة، وأرسلوا هدايا، وأعجبوا، وشاركوا في نقاشات مباشرة.
+
+يرجى اتباع إرشادات مجتمعنا. يجب أن يكون عمر منشئي المحتوى والمشاهدين ١٨ عامًا أو أكثر لبدء البث المباشر، وإعادة الشحن، وإرسال الهدايا، واستخدام العديد من الميزات الأخرى.</string>
+    <string name="txt_null_profile">حدث خطأ أثناء معالجة استجابة الملف الشخصي</string>
+    <string name="txt_null">حدث خطأ أثناء معالجة الاستجابة</string>
+    <string name="please_validate_profile">يرجى التحقق من صحة الملف الشخصي أولاً</string>
+    <string name="d_new_comments">%s تعليق جديد</string>
+    <string name="only_people_with_more_than_100_followers_can_post_live">يمكن فقط للأشخاص الذين لديهم أكثر من %s متابعًا بدء البث المباشر.</string>
+    <string name="live_stream_service_unavailable">خدمة البث المباشر قيد الصيانة!</string>
+    <string name="wallet_service_under_maintenance">المحفظة قيد الصيانة!</string>
+    <string name="live_has_ended">انتهى البث المباشر</string>
+    <string name="browse_live_videos">تصفح مقاطع الفيديو المباشرة</string>
+    <string name="kicked_out_from_stream">\"!طُرِد من البث المباشر\"</string>
+    <string name="txt_request_sent">تم ارسال الطلب</string>
+    <string name="txt_request_received">تم استلام الطلب</string>
+    <string name="already_request_received_from_this_guest">لقد تلقيت بالفعل طلبًا من هذا الضيف!</string>
+    <string name="go_live_together">ابدأ البث المباشر معًا</string>
+    <string name="newviewers">المشاهدون</string>
+    <string name="top_viewers">أفضل المشاهدين</string>
+    <string name="invite_sent">أرسلت الدعوة</string>
+    <string name="already_request_received_from_this_host">تم استلام الطلب بالفعل من هذا المضيف!</string>
+    <string name="you_re_kicked_out_from_stream_by_stream_owner">لقد تم طردك من البث بواسطة مالك البث!</string>
+    <string name="txt_guest">ضيف</string>
+    <string name="txt_multilivenew">متعدد</string>
+    <string name="txt_notify">يخطر</string>
+    <string name="txt_giftnew">هدية</string>
+    <string name="txt_roomfulltext">الغرفة ممتلئة بالفعل!</string>
+    <string name="add_guest_tab_request">طلب</string>
+    <string name="add_guest_tab_request_count">طلب %1$d</string>
+    <string name="add_guest_tab_guest">ضيف</string>
+    <string name="invite_guests">دعوة ضيوف</string>
+    <string name="invite_guests_subtitle">زد تفاعل غرفتك</string>
+    <string name="add_guest_sorting_hint">سيتم تطبيق إعدادات الفرز على جانب المشاهدين.</string>
+    <string name="add_guest_sort_default">افتراضي</string>
+    <string name="add_guest_co_host">مضيف مشارك</string>
+    <string name="add_guest_no_requests">لا توجد طلبات ضيوف بعد</string>
+    <string name="add_guest_no_guests">لا يوجد ضيوف في الغرفة بعد</string>
+    <string name="add_guest_layout">تخطيط الغرفة</string>
+    <string name="add_guest_settings">إعدادات الضيوف</string>
+    <string name="add_guest_camera">كاميرا</string>
+    <string name="add_guest_remove">إزالة الضيف</string>
+    <string name="txt_userwentoffline">أصبح المستخدم غير متصل!</string>
+    <string name="txt_addtitle">إضافة عنوان</string>
+    <string name="txt_noguestfound">لم يتم العثور على أي ضيف</string>
+    <string name="txt_nocoinsforsendgift">لا توجد عملات معدنية متاحة لإرسال هدية، تحتاج إلى إعادة الشحن</string>
+    <string name="txt_hostrejected_therequest">لقد رفض المضيف طلبك</string>
+    <string name="txt_turn">دور</string>
+    <string name="txt_mute">صامت</string>
+    <string name="mute_messages">كتم الرسائل</string>
+    <string name="unmute_messages">إلغاء الكتم</string>
+    <string name="pin_to_top">تثبيت في الأعلى</string>
+    <string name="dm_delete_chat_confirm">حذف هذه المحادثة؟</string>
+    <string name="dm_you_blocked_user">لقد حظرت هذا المستخدم</string>
+    <string name="dm_blocked_by_peer">%1$s قام بحظرك</string>
+    <string name="dm_block_title">حظر؟</string>
+    <string name="dm_block_message">حظر %1$s؟</string>
+    <string name="dm_report_success">تم إرسال البلاغ</string>
+    <string name="dm_unreport_success">تم إزالة البلاغ</string>
+    <string name="continue_with_whatsapp">المتابعة باستخدام واتساب</string>
+    <string name="login_with_whatsapp">تسجيل الدخول باستخدام الواتساب</string>
+    <string name="verify">يؤكد</string>
+    <string name="verified">تم التحقق</string>
+    <string name="deselect_all">إلغاء تحديد الكل</string>
+    <string name="update_title">حدث التطبيق</string>
+    <string name="update_message">حدث التطبيق</string>
+    <string name="force_update_continue_message">يرجى تحديث التطبيق للمتابعة</string>
+    <string name="update_now">حدث الآن</string>
+    <string name="home_live">البث</string>
+    <string name="show_all_asset">عرض كافة الأصول</string>
+    <string name="hide_all_assets">إخفاء أيقونات الشاشة</string>
+    <string name="new_invite_text">انضم إلى VLOP وشاهد ما كنت أفعله!</string>
+    <string name="content_1">اكتشف أبرز المبدعين الذين يلهمونك.\"</string>
+    <string name="read_more1">..أكثر</string>
+    <string name="read_less1"> أقل</string>
+    <string name="search_by_name_username">البحث حسب الاسم أو اسم المستخدم</string>
+    <string name="search_username_or_display_name">ابحث عن اسم المستخدم أو الاسم المعروض</string>
+    <string name="find_friend">البحث عن أصدقاء</string>
+    <string name="show_original_content">انظر الأصل</string>
+    <string name="show_translated_content">انظر الترجمة</string>
+    <string name="search_name_or_username">أدخل أسماء الأشخاص أو أسماء المستخدمين للبحث عنهم على VLOP</string>
+    <string name="coins_updated">تم إضافة العملات إلى حسابك</string>
+    <string name="select_gift_tosend">يرجى اختيار هدية واحدة</string>
+    <string name="bypurchase_content">اشترِ العملات لإرسال الهدايا ودعم المبدعين والاستمتاع بمزيد من الميزات في VLOP.</string>
+    <string name="invite_yourfriendreqardyourslef">ادعُ أصدقاءك كافئ نفسك</string>
+    <string name="shareyourprofile_connect">شارك ملفك الشخصي للتواصل</string>
+    <string name="find_contact">البحث عن جهات الاتصال</string>
+    <string name="syncfind_contact">مزامنة جهات الاتصال أو البحث عنها</string>
+    <string name="allow_alhawana_to_sync_your_contacts">اسمح لتطبيق VLOP بمزامنة جهات الاتصال الخاصة بك</string>
+    <string name="allow_access_contact">اسمح لتطبيق VLOP بمزامنة\nجهات اتصالك</string>
+    <string name="will_help_find">سنساعدك في العثور على جهات الاتصال\nالتي تستخدم تطبيق VLOP بالفعل</string>
+    <string name="helpcontent">سنساعدك في العثور على جهات الاتصال\nالتي تستخدم تطبيق VLOP بالفعل</string>
+    <string name="permission_required_contacts">اسمح لتطبيق VLOP بمزامنة\nجهات اتصالك</string>
+    <string name="no_phone_contacts_found">لم يتم العثور على جهات اتصال الهاتف على الجهاز.</string>
+    <string name="no_matches_found">لم يتم مطابقة أي جهات اتصال.</string>
+    <string name="server_error">لم يتم العثور على جهات اتصال</string>
+    <string name="wecound_not_find_suggestions">لم نتمكن من العثور على أي جهة اتصال لاقتراحها</string>
+    <string name="no_friends_found">لم يتم العثور على أي جهات اتصال، لذا لا يوجد أصدقاء.</string>
+    <string name="continue_new">يكمل</string>
+    <string name="txt_sync_contacts">مزامنة جهات الاتصال...</string>
+    <string name="no_txt">لا</string>
+    <string name="invite_txt">يدعو</string>
+    <string name="coins_txt">عملات</string>
+    <string name="oaky_txt">تمام</string>
+    <string name="cancel_txt">يلغي</string>
+    <string name="no_videos_found">لاتوجد مقاطع فيديو</string>
+    <string name="videos_txt">الفيديوهات</string>
+    <string name="yes_txt">نعم</string>
+    <string name="view_txt">عرض</string>
+    <string name="more_txt">المزيد</string>
+    <string name="gif_txt">صورة GIF</string>
+    <string name="no_user_txt">لا يوجد مستخدمون</string>
+    <string name="message_txt">رسالة</string>
+    <string name="max_file_size_allowed">يجب أن يكون حجم الملف أقل من 50 ميجا بايت</string>
+    <string name="enter_edittext_for_instagram_title">رابط إنستغرام</string>
+    <string name="enter_edittext_for_youtube_title">رابط يوتيوب</string>
+    <string name="enter_edittext_for_external_title">رابط خارجي</string>
+    <string name="enter_edittext_for_instagram_link">أدخل رابط إنستغرام الخاص بك</string>
+    <string name="enter_edittext_for_youtube_link">أدخل رابط يوتيوب الخاص بك</string>
+    <string name="enter_edittext_for_external_link">أدخل الرابط الخارجي</string>
+    <string name="enter_addlink">إضافة رابط</string>
+    <string name="enter_links">الروابط</string>
+    <string name="enter_instagram_link">رابط إنستغرام</string>
+    <string name="enter_youtube_link">رابط يوتيوب</string>
+    <string name="enter_external_link">رابط خارجي</string>
+    <string name="enter_add_bio">أضف نبذة</string>
+    <string name="take_photo">التقاط صورة</string>
+    <string name="upload_photo">رفع صورة</string>
+    <string name="view_photo">عرض الصورة</string>
+    <string name="change_pht">تغيير الصورة</string>
+    <string name="paypal_id">معرّف PayPal</string>
+    <string name="add_paypal_idtext">إضافة معرف باي بال</string>
+    <string name="send_to">إرسال إلى</string>
+    <string name="generate">إنشاء</string>
+    <string name="repost">إعادة نشر</string>
+    <string name="delete_repost">حذف إعادة النشر</string>
+    <string name="enter_yourpaypal_id">أدخل معرف PayPal الخاص بك</string>
+    <string name="enter_yourpaypal_id_toreceive_payment">أدخل معرف PayPal الخاص بك لتلقي المدفوعات.</string>
+    <string name="seven_day">لا يمكن تغيير اسمك إلا مرة واحدة كل 24 ساعة.</string>
+    <string name="user_name_change_alert">يمكنك تغيير اسم المستخدم مرة واحدة كل 24 ساعة. سيؤدي تغيير اسم المستخدم أيضًا إلى تغيير رابط ملفك الشخصي.</string>
+    <string name="txt_edit_bio">يمكنك تعديل سيرتك الذاتية في أي وقت.</string>
+    <string name="txt_enter_bio">أدخل سيرتك الذاتية</string>
+    <string name="txt_plz_watch_onyoutube_chan">الرجاء المشاهدة على قناتي على اليوتيوب</string>
+    <string name="txt_add_youtubelink">أضف رابط اليوتيوب الخاص بك عند تعديل الملف الشخصي</string>
+    <string name="txt_basic_info_text">معلومات أساسية</string>
+    <string name="title_activity_photoedit">تعديل الصورة</string>
+    <string name="use_qr_code">استخدم رمز الاستجابة السريعة</string>
+    <string name="would_you_like_more_text_or_help">هل تريد المزيد من النصوص أو المساعدة؟</string>
+    <string name="text">نص</string>
+    <string name="tap_to_add_audio">انقر لإضافة صوت</string>
+    <string name="suggested_audio">مقاطع صوتية مقترحة</string>
+    <string name="overlay">تراكب</string>
+    <string name="next_arrow">التالي</string>
+    <string name="create_text_post">إنشاء منشور نصي</string>
+    <string name="write_something_awesome">اكتب شيئًا رائعًا! 🚀</string>
+    <string name="bg">الخلفية</string>
+    <string name="color">اللون</string>
+    <string name="size">الحجم</string>
+    <string name="font">الخط</string>
+    <string name="camera_photo">صورة بالكاميرا</string>
+    <string name="camera_video">فيديو بالكاميرا</string>
+    <string name="gallery_video">فيديو من المعرض</string>
+    <string name="audio_name">اسم الصوت</string>
+    <string name="room_already_full">الغرفة ممتلئة بالفعل!</string>
+    <string name="music">موسيقى</string>
+    <string name="failed_to_access_video">فشل الوصول إلى الفيديو</string>
+    <string name="failed_to_prepare_preview">فشل في إعداد المعاينة</string>
+    <string name="please_pick_image_video_audio">يرجى اختيار صورة/فيديو وصوت أولاً.</string>
+    <string name="image_selected">تم اختيار الصورة</string>
+    <string name="images_selected">تم اختيار %1$d صورة</string>
+    <string name="videos_exceed_limit">%1$d فيديو يتجاوز حد 10 ميجابايت ولم يتم إضافته</string>
+    <string name="videos_selected">تم اختيار %1$d فيديو</string>
+    <string name="no_videos_selected">لم يتم اختيار أي فيديو</string>
+    <string name="audio_selected">تم اختيار الصوت</string>
+    <string name="selected_audio">الصوت المحدد</string>
+    <string name="sound_already_selected">تم اختيار الصوت بالفعل</string>
+    <string name="photo_captured">تم التقاط الصورة</string>
+    <string name="camera_canceled">تم إلغاء الكاميرا</string>
+    <string name="unable_to_open_camera">تعذر فتح الكاميرا</string>
+    <string name="video_size_exceeds_limit">حجم الفيديو (%1$s) يتجاوز حد 50 ميجابايت</string>
+    <string name="video_captured">تم التقاط الفيديو</string>
+    <string name="capture_failed">فشل الالتقاط</string>
+    <string name="unable_to_open_audio">تعذر فتح الصوت</string>
+    <string name="preview_failed">فشلت المعاينة</string>
+    <string name="audio_removed">تم إزالة الصوت</string>
+    <string name="trimming">جارٍ القص…</string>
+    <string name="done">تم</string>
+    <string name="audio_trimmed">تم قص الصوت</string>
+    <string name="trim_failed">فشل القص</string>
+    <string name="max_images_limit">يمكنك إضافة ما يصل إلى 35 صورة</string>
+    <string name="image_counter_default">0/35</string>
+    <string name="no_images_selected">لم يتم اختيار صور</string>
+    <string name="failed_to_access_image">فشل الوصول إلى الصورة</string>
+    <string name="failed_to_access_audio">فشل الوصول إلى الصوت</string>
+    <string name="processing_may_take_time">جارٍ المعالجة… (قد يستغرق بضع ثوانٍ)</string>
+    <string name="saved_to_downloads">تم الحفظ في التنزيلات</string>
+    <string name="save_failed">فشل الحفظ: %1$s</string>
+    <string name="failed_to_create_video">فشل إنشاء الفيديو</string>
+    <string name="no_app_to_play_video">لم يتم العثور على تطبيق لتشغيل الفيديو</string>
+    <string name="preparing_preview">جارٍ إعداد المعاينة…</string>
+    <string name="unable_to_export">تعذر التصدير</string>
+    <string name="please_select_audio_first">يرجى اختيار الصوت أولاً.</string>
+    <string name="text_size">حجم النص</string>
+    <string name="size_sp">الحجم: %1$dsp</string>
+    <string name="text_color">لون النص</string>
+    <string name="background">الخلفية</string>
+    <string name="font_weight">سمك الخط</string>
+    <string name="regular">عادي</string>
+    <string name="bold">غامق</string>
+    <string name="light">خفيف</string>
+    <string name="preparing">جارٍ الإعداد…</string>
+    <string name="followers_alert">يمكن فقط للمستخدمين الذين لديهم أكثر من 1000 متابع البث المباشر.</string>
+    <string name="suggested_accounts">الحسابات المقترحة</string>
+    <string name="people_you_may_know">أشخاص قد تعرفهم</string>
+    <string name="search_user_stats">%1$s متابع · %2$s إعجاب</string>
+    <string name="search_user_stats_followers_only">%1$s متابع</string>
+    <string name="just_joined_app">انضم للتو إلى %1$s</string>
+    <string name="label_new">جديد</string>
+    <string name="share_profile">مشاركة الملف الشخصي</string>
+    <string name="live_room_layout">تخطيط غرفة البث المباشر</string>
+    <string name="flexible_grid_layout_desc">تخطيط شبكي مرن بإطارات فيديو متساوية. يدعم حتى 16 ضيفاً.</string>
+    <string name="perfect_for_open_guest_connections">مثالي للاتصالات المفتوحة مع الضيوف.</string>
+    <string name="default_layout">افتراضي</string>
+    <string name="guest_1">ضيف واحد</string>
+    <string name="guests_3">3 ضيوف</string>
+    <string name="guests_6">6 ضيوف</string>
+    <string name="guests_9">9 ضيوف</string>
+    <string name="guests_16">16 ضيفاً</string>
+    <string name="add_category">إضافة فئة</string>
+    <string name="add_category_subtitle">ستساعد فئة البث المباشر في الوصول إلى المزيد من المشاهدين ذوي الاهتمامات المشابهة.</string>
+    <string name="add_more">إضافة المزيد</string>
+    <string name="cat_entertainment_fun">الترفيه والمرح</string>
+    <string name="cat_esports_gaming">الرياضات الإلكترونية والألعاب</string>
+    <string name="cat_culture_religion">الثقافة والدين</string>
+    <string name="cat_sports">الرياضة</string>
+    <string name="cat_music">الموسيقى</string>
+    <string name="cat_finance_business">المالية والأعمال</string>
+    <string name="cat_food_cooking">الطعام والطبخ</string>
+    <string name="cat_art_crafting">الفن والحرف</string>
+    <string name="cat_news_politics">الأخبار والسياسة</string>
+    <string name="cat_society_education">المجتمع والتعليم</string>
+    <string name="cat_other_content">محتوى آخر</string>
+    <string name="action_change_upper">تغيير</string>
+    <string name="title_beauty">تجميل</string>
+    <string name="title_effects">تأثيرات</string>
+    <string name="title_camera">كاميرا</string>
+    <string name="title_mirror">مرآة</string>
+    <string name="title_voice">صوت</string>
+    <string name="title_mic">ميكروفون</string>
+    <string name="title_layout">تخطيط</string>
+    <string name="title_settings">إعدادات</string>
+    <string name="title_video">فيديو</string>
+    <string name="title_live">بث مباشر</string>
+    <string name="title_audio">صوت</string>
+    <string name="title_share">مشاركة</string>
+    <string name="settings_title_main">الإعدادات</string>
+    <string name="settings_subtitle">تنطبق هذه الإعدادات على جميع البثوث المباشرة</string>
+    <string name="settings_done">تم</string>
+    <string name="settings_comment">إعدادات التعليق</string>
+    <string name="settings_costreamer">دعوة مضيف مشارك</string>
+    <string name="settings_reservation">السماح بتلقي الحجوزات</string>
+    <string name="settings_multiguest">السماح بضيوف متعددين</string>
+    <string name="settings_topic">السماح بإدخال موضوع عند التقديم</string>
+    <string name="settings_layout">تخطيط غرفة البث المباشر</string>
+    <string name="settings_default">افتراضي</string>
+    <string name="settings_unmute_gift">إلغاء كتم أصوات الهدايا</string>
+    <string name="settings_allow_gift">السماح بإرسال الهدايا</string>
+    <string name="settings_luckybox">السماح بصندوق الحظ</string>
+    <string name="settings_moderators">المشرفون</string>
+    <string name="live_hourly_ranking">التصنيف بالساعة</string>
+    <string name="live_add_wishes">إضافة أمنيات</string>
+    <string name="new_message">رسالة جديدة</string>
+    <string name="top_up_bonus">مكافأة الشحن</string>
+    <string name="tab_silver_age">العصر الفضي</string>
+    <string name="tab_exclusive">حصري</string>
+    <string name="tab_sports">الرياضة</string>
+    <string name="gift_1_coin">هدية 1 عملة</string>
+    <string name="one_coin">عملة واحدة</string>
+    <string name="get_bonus">احصل على مكافأة</string>
+    <string name="live_ended_title">انتهى البث المباشر</string>
+    <string name="stats_data">البيانات</string>
+    <string name="stats_revenue">الأرباح</string>
+    <string name="stats_duration">المدة</string>
+    <string name="stats_new_followers">متابعون جدد</string>
+    <string name="stats_viewers">المشاهدون</string>
+    <string name="stats_pcu">ذروة المشاهدين المتزامنين</string>
+    <string name="stats_supporters">الداعمون</string>
+    <string name="stats_likes">الإعجابات</string>
+    <string name="stats_comments">التعليقات</string>
+    <string name="stats_co_streamers">المضيفون المشاركون</string>
+    <string name="stats_votes">الأصوات</string>
+    <string name="send_gift">إرسال هدية</string>
+    <string name="send_a_gift">أرسل هدية</string>
+    <string name="send_a_gift_subtitle">أظهر دعمك وتقديرك للمبدع</string>
+    <string name="gift_cat_all">الكل</string>
+    <string name="gift_cat_popular">الأكثر شعبية</string>
+    <string name="gift_cat_saudi">سعودي</string>
+    <string name="gift_cat_premium">مميز</string>
+    <string name="your_balance">رصيدك</string>
+    <string name="create_new_poll">إنشاء تصويت جديد</string>
+    <string name="add_poll">إضافة استطلاع</string>
+    <string name="create_poll">إنشاء تصويت</string>
+    <string name="delete_poll">حذف الاستطلاع</string>
+    <string name="enter_question">أدخل السؤال</string>
+    <string name="poll_question_count">%1$d/200</string>
+    <string name="poll_option_count">%1$d/80</string>
+    <string name="poll_created_success">تم إنشاء الاستطلاع بنجاح</string>
+    <string name="poll_deleted_success">تم حذف الاستطلاع بنجاح</string>
+    <string name="poll_need_two_options">يرجى إدخال خيارين على الأقل</string>
+    <string name="poll_question_required">يرجى إدخال سؤال</string>
+    <string name="poll_vote_count">%1$d صوت</string>
+    <string name="poll_votes_count">%1$d أصوات</string>
+    <string name="poll_percent">%1$d%%</string>
+    <string name="question">السؤال</string>
+    <string name="add_option">إضافة خيار</string>
+    <string name="poll_5m">5 د</string>
+    <string name="poll_10m">10 د</string>
+    <string name="poll_30m">30 د</string>
+    <string name="custom">مخصص</string>
+    <string name="manual">✋  يدوي</string>
+    <string name="action_save_btn">حفظ</string>
+    <string name="start_poll">بدء التصويت</string>
+    <string name="no_viewers_found">لم يتم العثور على مشاهدين</string>
+    <string name="gift">هدية</string>
+    <string name="title_recommend">موصى به</string>
+    <string name="friends">الأصدقاء</string>
+    <string name="title_recent">الأخيرة</string>
+    <string name="title_quick_invites">دعوات سريعة</string>
+    <string name="random_invite_another_streamer">دعوة مُبث آخر بشكل عشوائي للانضمام</string>
+    <string name="action_start">بدء</string>
+    <string name="title_interactions">التفاعلات</string>
+    <string name="title_poll">استطلاع</string>
+    <string name="poll_question_sample">ما لونك المفضل؟</string>
+    <string name="poll_option_a">الخيار أ</string>
+    <string name="poll_option_b">الخيار ب</string>
+    <string name="ask_a_question">اطرح سؤالاً…</string>
+    <string name="poll_option_hint">الخيار %1$s</string>
+    <string name="poll_char_count">%1$d/24</string>
+    <string name="poll_new_started">تم بدء استطلاع جديد!</string>
+    <string name="poll_saved">تم حفظ الاستطلاع</string>
+    <string name="poll_max_options">الحد الأقصى 4 خيارات</string>
+    <string name="poll_started">تم بدء الاستطلاع!</string>
+    <string name="poll_help_clicked">تم النقر على المساعدة</string>
+    <string name="host_disabled_chat">قام المضيف بتعطيل الدردشة</string>
+    <string name="expected_waiting">وقت الانتظار المتوقع </string>
+    <string name="expected_waiting_seconds">%1$s ثانية</string>
+    <string name="title_host_stream">+بث</string>
+    <string name="title_host_guests">+ضيوف</string>
+    <string name="title_host_interaction">تفاعل</string>
+    <string name="title_host_more">المزيد</string>
+    <string name="title_host_share">مشاركة</string>
+    <string name="say_something">قل شيئا...</string>
+    <string name="say_something_chip">قل شيئا</string>
+    <string name="title_host_settings">إعدادات المضيف</string>
+    <string name="title_live_setup">إعداد البث</string>
+    <string name="title_enhance">تحسين</string>
+    <string name="title_beauty_normal">تجميل</string>
+    <string name="title_effects_normal">تأثيرات</string>
+    <string name="title_voice_normal">صوت</string>
+    <string name="title_sound">الصوت</string>
+    <string name="title_tools">أدوات</string>
+    <string name="action_pause_live">إيقاف البث مؤقتاً</string>
+    <string name="title_mirror_camera">عكس الكاميرا</string>
+    <string name="title_rotate_screen">تدوير الشاشة</string>
+    <string name="title_mute_microphone">كتم الميكروفون</string>
+    <string name="real_time_performance">الأداء الفعلي</string>
+    <string name="title_pro_tools">أدوات احترافية</string>
+    <string name="title_general_settings">الإعدادات العامة</string>
+    <string name="title_select_live_type">اختر نوع البث</string>
+    <string name="title_single_live">بث فردي</string>
+    <string name="title_pk">مواجهة PK</string>
+    <string name="title_match_invite">دعوة المباراة</string>
+    <string name="action_start_match">بدء المباراة</string>
+    <string name="action_accept">قبول</string>
+    <string name="action_decline">رفض</string>
+    <string name="title_game">لعبة</string>
+    <string name="action_follow">متابعة</string>
+    <string name="txt_plusguest">+ضيف</string>
+    <string name="title_reposts">إعادة النشر</string>
+    <string name="reposts_count_subtitle">%1$s إجمالاً، %2$s من أشخاص تتابعهم.</string>
+    <string name="add_to_your_repost">أضف إلى إعادة النشر الخاصة بك...</string>
+    <string name="comments_count_label">%d تعليقات</string>
+    <string name="replying_to_user">الرد على @%1$s</string>
+    <string name="editing_comment">تعديل التعليق</string>
+    <string name="now_label">الآن</string>
+    <string name="nouserfound">لم يتم العثور على مستخدم</string>
+    <string name="permission_explain_location">يلزم الوصول إلى الموقع لبدء VLOP</string>
+    <string name="follow">متابعة</string>
+    <string name="notification_settings">إعدادات الإشعارات</string>
+    <string name="notification_settings_subtitle">إشعارات المنشورات المخصصة تعتمد على اهتماماتك.</string>
+    <string name="personalised">مخصص</string>
+    <string name="follow_to_set_up_notifications">تابع %1$s لإعداد الإشعارات</string>
+    <string name="users_posts">منشورات %1$s</string>
+    <string name="Reposted_Successfully">تم إعادة نشر الفيديو إلى حسابك بنجاح</string>
+    <string name="Reposted_removed">تم حذف إعادة نشر الفيديو بنجاح</string>
+    <string name="Reposted_failed">فشلت إعادة النشر!</string>
+    <string name="add_yr_repost">أضف إلى إعادات النشر الخاصة بك!</string>
+    <string name="add_a_thought">أضف فكرة...</string>
+    <string name="you_reposted">لقد أعدت النشر</string>
+    <string name="reposted">أعاد النشر</string>
+    <string name="repost_count_label">%1$s أعاد النشر</string>
+    <string name="user_reposted">%1$s أعاد النشر</string>
+    <string name="invalid_username_characters">استخدم الحروف والأرقام والنقاط والشرطات السفلية فقط.</string>
+    <string name="come_soon">قريبًا..!!</string>
+    <string name="system_welcome_title">مرحباً! 💜</string>
+    <string name="system_welcome_message">حدّث تطبيقك للاستمتاع بأحدث الميزات ✨ يجب أن يكون عمرك 18 عاماً أو أكثر للبث المباشر أو الشحن أو إرسال العملات 🚀 ترقّب المزيد — لقد بدأنا للتو!</string>
+    <string name="system_gift_sound_on">تم تشغيل أصوات الهدايا في غرفة البث المباشر هذه</string>
+    <string name="end_live_title">إنهاء البث المباشر؟</string>
+    <string name="end_live_message">هل أنت متأكد أنك تريد إنهاء البث المباشر؟\nسيتم قطع اتصال المشاهدين.</string>
+    <string name="end_live_action">إنهاء البث</string>
+    <string name="disconnect_confirm_title">هل أنت متأكد أنك تريد\nقطع الاتصال؟</string>
+    <string name="disconnect_action">قطع الاتصال</string>
+    <string name="live_ended_at">انتهى في: %1$s</string>
+    <string name="gph_remove">إزالة</string>
+    <string name="Mention_txt">إشارة</string>
+    <string name="mention_button_clicked">تم النقر على زر الإشارة!</string>
+    <string name="share_whatsapp">واتساب</string>
+    <string name="share_status">الحالة</string>
+    <string name="share_messenger">ماسنجر</string>
+    <string name="share_instagram_direct">إنستغرام دايركت</string>
+    <string name="share_sms">رسالة نصية</string>
+    <string name="share_email">بريد إلكتروني</string>
+    <string name="share_x">X</string>
+    <string name="share_stories">القصص</string>
+    <string name="share_facebook">فيسبوك</string>
+    <string name="share_report">إبلاغ</string>
+    <string name="share_favourite">المفضلة</string>
+    <string name="share_duet">دويتو</string>
+    <string name="share_not_interested">غير مهتم</string>
+    <string name="share_download">تنزيل</string>
+    <string name="share_playback_speed">سرعة التشغيل</string>
+    <string name="share_as_gif">مشاركة كـ GIF</string>
+    <string name="playback_speed_normal">1x (عادي)</string>
+    <string name="marked_not_interested">تم وضع علامة غير مهتم</string>
+    <string name="preparing_video">جارٍ تجهيز الفيديو…</string>
+    <string name="failed_to_prepare_video">فشل تجهيز الفيديو!</string>
+    <string name="link_copied">تم نسخ الرابط</string>
+    <string name="invite_friend">دعوة صديق</string>
+    <string name="shared_video_subject">فيديو مشارك</string>
+    <string name="share_via">مشاركة عبر</string>
+    <string name="app_not_installed">التطبيق غير مثبت</string>
+    <string name="whatsapp_not_available">واتساب غير متوفر على جهازك</string>
+    <string name="repost_add">إضافة</string>
+    <string name="validation_failed_for">فشل التحقق من %s</string>
+    <string name="field_gender">الجنس</string>
+    <string name="add_gender">إضافة الجنس</string>
+    <string name="add_number">إضافة رقم</string>
+    <string name="your_phone_number">رقم هاتفك: %1$s</string>
+    <string name="your_email">بريدك الإلكتروني: %1$s</string>
+    <string name="linked_phone_desc">رقم الهاتف هذا مرتبط بحسابك وهو مرئي لك فقط. إذا قمت بتغييره، فقد يتم الاحتفاظ به لأغراض استعادة الحساب.</string>
+    <string name="linked_email_desc">البريد الإلكتروني هذا مرتبط بحسابك وهو مرئي لك فقط. إذا قمت بتغييره، فقد يتم الاحتفاظ به لأغراض استعادة الحساب.</string>
+    <string name="change_phone">تغيير الهاتف</string>
+    <string name="unlink_phone">إلغاء ربط الهاتف</string>
+    <string name="change_email">تغيير البريد الإلكتروني</string>
+    <string name="unlink_email">إلغاء ربط البريد الإلكتروني</string>
+    <string name="contact_unlinked_successfully">تم إلغاء الربط بنجاح</string>
+    <string name="enter_otp_to_unlink">أدخل رمز التحقق المرسل إلى هاتفك لإلغاء الربط</string>
+    <string name="confirm_unlink">تأكيد</string>
+    <string name="choose_gender">اختر الجنس</string>
+    <string name="rather_not_to_say">أفضل عدم الإفصاح</string>
+    <string name="field_date_of_birth">تاريخ الميلاد</string>
+    <string name="field_link">الرابط</string>
+    <string name="edit_field">تعديل الحقل</string>
+    <string name="saudi_otp_welcome">مرحباً</string>
+    <string name="saudi_otp_welcome_desc">أدخل رقم هاتفك للمتابعة إلى VLOP والاستمتاع بالمراسلة مع أصدقائك</string>
+    <string name="saudi_otp_phone_hint">رقم الهاتف</string>
+    <string name="saudi_otp_code_verification">رمز\nالتحقق</string>
+    <string name="saudi_otp_sent_on">أدخل كلمة المرور لمرة واحدة المرسلة إلى</string>
+    <string name="saudi_otp_resend">إعادة إرسال الرمز</string>
+    <string name="saudi_otp_invalid_phone">يرجى إدخال رقم هاتف صالح</string>
+    <string name="saudi_otp_enter_code">يرجى إدخال الرمز المكون من 6 أرقام</string>
+    <string name="live_rewards">المكافآت</string>
+    <string name="live_rewards1">إجمالي المكافآت</string>
+    <string name="available_redeem1">الأرباح</string>
+    <string name="accumulated_diamonds_s">الماس المتراكم: %s</string>
+    <string name="available_gems">الجواهر المتاحة:</string>
+    <string name="withdraw">سحب</string>
+    <string name="exchange">تبديل</string>
+    <string name="go_live_now_to_collect_more_rewards"><![CDATA[ابدأ البث الآن لجمع المزيد من المكافآت >]]></string>
+    <string name="transactions">المعاملات</string>
+    <string name="no_transactions_found">لا توجد معاملات</string>
+    <string name="winning_message">سيتم إضافة مبلغ الفوز والهدايا المستلمة (%1$d جوهرة) بعد 72 ساعة فقط</string>
+    <string name="reward_crafted">*مكافأة %1$s قيد المعالجة وستُحدَّث خلال 72 ساعة.</string>
+    <string name="by_continuing_you_agree_to_the_virtual_item_policy_this_exchange_is_not_eligible_for_a_refund">بمتابعتك، فإنك توافق على سياسة العناصر الافتراضية. هذا التبادل غير مؤهل لاسترداد الأموال</string>
+    <string name="available_s_s_coins">المتوفر: %1$s (%2$s عملات)</string>
+    <string name="exchange_earnings_for_coins">تحويل الأرباح إلى عملات</string>
+    <string name="exchange_earnings_subtitle">حوّل أرباحك إلى عملات واستخدمها لإرسال الهدايا ودعم المبدعين.</string>
+    <string name="available_balance_to_exchange_for_coins">الرصيد المتاح للتحويل</string>
+    <string name="select_amount_to_exchange">اختر المبلغ للتحويل</string>
+    <string name="custom_amount">مبلغ مخصص</string>
+    <string name="exchange_coins_paren">(%1$s عملات)</string>
+    <string name="total">الإجمالي</string>
+    <string name="from_live_rewards_s_s_coins">من المكافآت: %1$s (%2$s عملات)</string>
+    <string name="number_of_coins">عدد العملات المعدنية</string>
+    <string name="amount">%1$s %2$s</string>
+    <string name="amount_greater_than">يجب أن يكون الحد الأدنى للمبلغ المراد سحبه أكبر من </string>
+    <string name="nd_less_than">وأقل من أو يساوي</string>
+    <string name="kindly_select_any_one_of_package_forexchange">يرجى اختيار أي من الباقات للتبادل</string>
+    <string name="recent_logged_in_device_only_allowed_for_coin_exchange">الجهاز الذي تم تسجيل الدخول منه مؤخرًا فقط مسموح له بتبديل العملات.</string>
+<!-- Withdraw / payout (ported from Chobi) -->
+    <string name="add_payment_method">إضافة طريقة دفع</string>
+    <string name="amount_you_receive_s">المبلغ الذي ستتلقاه: %s</string>
+    <string name="daily_withdrawal_limit_remain_total">حد السحب اليومي (المتبقي/الإجمالي):</string>
+    <string name="daily_withdrawal_limit_remain_total_s_s">حد السحب اليومي (المتبقي/الإجمالي) %1$s / %2$s</string>
+    <string name="please_enter_the_correct_account_information_otherwise_your_withdrawal_may_be_affected">يرجى إدخال معلومات الحساب الصحيحة، وإلا قد يتأثر سحب الأموال الخاص بك.</string>
+    <string name="withdrawal_method">طريقة السحب</string>
+    <string name="choose_payout_method">اختر طريقة الدفع</string>
+    <string name="pay_pal">PayPal</string>
+    <string name="payment_method">طريقة الدفع او السداد</string>
+    <string name="payoneer">بايونير</string>
+    <string name="binance">بينانس</string>
+    <string name="withdraw_amount">مبلغ السحب</string>
+    <string name="select_a_payment_method_to_proceed">يرجى اختيار طريقة الدفع للمتابعة!</string>
+    <string name="please_enter_a_amount_to_proceed">يرجى إدخال المبلغ للمتابعة!</string>
+    <string name="amount_greater_than_zero">يجب أن يكون المبلغ أكبر من 0</string>
+    <string name="payoneer_toast">بالنسبة للسحب البنكي يجب أن يكون الحد الأدنى للمبلغ أكبر من 50 دولارًا</string>
+    <string name="not_ableto_withdraw">لا يمكن سحب هذا المبلغ لأن القيمة الدنيا أكبر من القيمة القصوى</string>
+    <string name="action_needed">الإجراء مطلوب!</string>
+    <string name="request_success_new">نجاح</string>
+    <string name="credited_amount_note">سيتم إضافة المبلغ إلى حسابك خلال 3 أيام عمل</string>
+    <string name="payout_failed">فشل الدفع</string>
+    <string name="nd_less_than1">وأقل من %1$s</string>
+    <string name="crypto">عملة مشفرة</string>
+    <string name="invalid_paypal_id">معرف Paypal / بريد إلكتروني غير صالح ، يرجى المحاولة مرة أخرى!</string>
+    <string name="enter_your_binance_address">أدخل عنوان Binance الخاص بك</string>
+    <string name="enter_your_account_name">أدخل اسم الحساب الخاص بك</string>
+    <string name="enter_your_iban_number">أدخل رقم الآيبان الخاص بك</string>
+    <string name="enter_your_bank_name">أدخل اسم البنك الخاص بك</string>
+    <string name="enter_your_bank_address">أدخل عنوان البنك الخاص بك</string>
+    <string name="payoneer_bank">بنك</string>
+    <string name="add_paypal">أضف باي بال الخاص بك</string>
+    <string name="binance_address">عنوان بينانس</string>
+    <string name="account_no">الاسم الكامل للحساب</string>
+    <string name="iban_number">رقم الآيبان</string>
+    <string name="bank_name">اسم البنك</string>
+    <string name="bank_address">عنوان البنك</string>
+    <string name="paypal">باي بال</string>
+    <string name="max_level_recharged">لقد وصلتَ إلى الحد الأقصى لليوم. لا يمكنك الآن شراء أي عملات. يُرجى الانتظار ٢٤ ساعة.</string>
+
+    <!-- Promotion / Add Your Links -->
+    <string name="add_link_pill">أضف رابط ($1.99)</string>
+    <string name="add_link_pill_active">تمت إضافة الرابط</string>
+    <string name="add_your_links">أضف روابطك</string>
+    <string name="powered_by">مدعوم من</string>
+    <string name="vlop_promo_partner">VLOP</string>
+    <string name="add_links_subtitle">روّج لمحتواك عبر إضافة رابط تفاعلي قابل للنقر فوق منشورك.</string>
+    <string name="destination_website_url">رابط الموقع أو المنتج</string>
+    <string name="destination_url_hint">https://example.com/deals</string>
+    <string name="paste">لصق</string>
+    <string name="choose_cta">اختر زر الإجراء (CTA)</string>
+    <string name="select_one_option">اختر خيارًا واحدًا</string>
+    <string name="cta_learn_more">اعرف المزيد</string>
+    <string name="cta_shop_now">يتعلم أكثر</string>
+    <string name="cta_download_now">حمّل الآن</string>
+    <string name="cta_book_now">احجز الآن</string>
+    <string name="cta_claim_discount">احصل على الخصم</string>
+    <string name="cta_join_now">انضم الآن</string>
+    <string name="cta_sign_up">سجّل الآن</string>
+    <string name="cta_listen_now">استمع الآن</string>
+    <string name="continue_to_promotion">المتابعة إلى الترويج</string>
+    <string name="promo_price_1_99">$1.99</string>
+    <string name="promo_secured_footer">مؤمّن بواسطة VLOP · تفعيل فوري مباشر</string>
+    <string name="enter_valid_url">يُرجى إدخال رابط موقع أو منتج صالح</string>
+    <string name="pasted_from_clipboard">تم اللصق من الحافظة</string>
+
+    <!-- Checkout Promotion -->
+    <string name="checkout_promotion">إتمام الدفع للترويج</string>
+    <string name="add_your_links_caps">أضف روابطك</string>
+    <string name="ssl_badge">تشفير 256-Bit SSL</string>
+    <string name="clickable_video_link_promotion">ترويج رابط فيديو قابل للنقر</string>
+    <string name="certified_partner_program">برنامج شركاء SnatchItUp المعتمد</string>
+    <string name="choose_your_plan">اختر خطتك</string>
+    <string name="select_subscription_duration">اختر مدة الاشتراك المناسبة لك.</string>
+    <string name="plan_1_month">شهر واحد</string>
+    <string name="billed_monthly">يُدفع شهريًا</string>
+    <string name="plan_standard">قياسي</string>
+    <string name="plan_3_months">3 أشهر</string>
+    <string name="save_048_today">وفّر $0.48 اليوم</string>
+    <string name="popular_badge">الأكثر شيوعًا</string>
+    <string name="off_8">خصم 8%</string>
+    <string name="plan_6_months">6 أشهر</string>
+    <string name="save_195_today">وفّر $1.95 اليوم</string>
+    <string name="best_value_badge">أفضل قيمة</string>
+    <string name="off_16">خصم 16%</string>
+    <string name="total_due_today">الإجمالي المستحق اليوم</string>
+    <string name="one_time_post_enhancement">تحسين المنشور لمرة واحدة</string>
+    <string name="interactive_post_banner">لافتة منشور تفاعلية</string>
+    <string name="processing_fee">رسوم المعالجة</string>
+    <string name="included_free">مشمولة ($0.00)</string>
+    <string name="estimated_clicks_boost">النقرات / الوصول المتوقع</string>
+    <string name="estimated_ctr_value">+350 CTR</string>
+    <string name="promo_payment_method">طريقة الدفع</string>
+    <string name="google_pay_stripe">Google Pay / VLOP Pay</string>
+    <string name="instant_authorization">تفويض فوري</string>
+    <string name="pay_and_activate_link">ادفع %1$s وفعّل الرابط</string>
+    <string name="secured_via_partner">مؤمَّن بواسطة SnatchItUp Stripe. تفعيل فوري ومباشر.</string>
+
+    <!-- Your Link Is Ready -->
+    <string name="your_link_is_ready">رابطك جاهز!</string>
+    <string name="your_link_ready_subtitle">تم تفعيل الترويج بنجاح وتثبيته على منشورك القادم.</string>
+    <string name="promo_status_label">الحالة</string>
+    <string name="active_promotion">ترويج نشط</string>
+    <string name="target_url_label">الرابط المستهدف</string>
+    <string name="button_cta_label">زر الإجراء</string>
+    <string name="done_btn">تم</string>
+    <string name="audio_category_new">اختر فئة المنشور...</string>
+    <string name="vlop_video">فيديو</string>
+    <string name="google_pay_stripe_new">Apple Pay / SnatchItUp Stripe</string>
+    <string name="txt_account_info">معلومات الحساب</string>
+    <string name="splashtext">Welcome</string>
+
+</resources>

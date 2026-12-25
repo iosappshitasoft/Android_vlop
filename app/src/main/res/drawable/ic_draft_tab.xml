@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Page outline (open at the bottom right where the pencil overlaps) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M11,21H7a2,2 0 0 1 -2,-2V5a2,2 0 0 1 2,-2h6l5,5v3"
+        android:strokeWidth="1.5"
+        android:strokeColor="#8F8F8F"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Folded corner -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M13,3v5h5"
+        android:strokeWidth="1.5"
+        android:strokeColor="#8F8F8F"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Text lines -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M8,12h6M8,15.5h3"
+        android:strokeWidth="1.5"
+        android:strokeColor="#8F8F8F"
+        android:strokeLineCap="round" />
+
+    <!-- Pencil -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14,21l0.8,-3.2l4.7,-4.7a1.6,1.6 0 0 1 2.3,2.3l-4.6,4.8z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#8F8F8F"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

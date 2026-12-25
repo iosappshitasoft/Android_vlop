@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "100405751769",
+    "project_id": "alhawanajd-455606",
+    "storage_bucket": "alhawanajd-455606.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:100405751769:android:4687db371872ae8edcf3c8",
+        "android_client_info": {
+          "package_name": "com.app.alhawanajd"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "100405751769-26g4i514gia0nrk6r4shqf1jda0o5kg3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.alhawanajd",
+            "certificate_hash": "e9a87730674c9b0b6258d351b72021073e279813"
+          }
+        },
+        {
+          "client_id": "100405751769-2o4uhhm0n45a0br0j64rotl7lonohplh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.alhawanajd",
+            "certificate_hash": "93dafea662738f3d53479732f584b999a565a8f5"
+          }
+        },
+        {
+          "client_id": "100405751769-o0tr45an9prkap1djusm18rlid4giqmk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgRkhiaPIzxnmz1ieeFq-pgGG6Q8HBbyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "100405751769-o0tr45an9prkap1djusm18rlid4giqmk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "100405751769-5chetglhu5u4ernf963j93veug7qpema.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.app.alhawana"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

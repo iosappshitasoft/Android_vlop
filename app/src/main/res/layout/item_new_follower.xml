@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="16dp"
+    android:paddingTop="14dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="14dp">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/imgAvatar"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/default_profile_image"
+        app:riv_mutate_background="true"
+        app:riv_oval="true" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="@font/outfit_semibold"
+            android:maxLines="1"
+            android:textAlignment="viewStart"
+            android:textColor="@color/colorWhite"
+            android:textDirection="ltr"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            tools:text="Ahamed1" />
+
+        <TextView
+            android:id="@+id/txtSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/outfit_medium"
+            android:maxLines="2"
+            android:textAlignment="viewStart"
+            android:textColor="#8E8E8E"
+            android:textDirection="ltr"
+            android:textSize="13sp"
+            tools:text="started following you now" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/btnFollow"
+        android:layout_width="wrap_content"
+        android:layout_height="34dp"
+        android:background="@drawable/bg_new_follower_follow_btn"
+        android:fontFamily="@font/outfit_semibold"
+        android:gravity="center"
+        android:minWidth="88dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:text="@string/follow"
+        android:textColor="@color/colorWhite"
+        android:textSize="13sp"
+        tools:visibility="visible" />
+</LinearLayout>

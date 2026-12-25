@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path name="my_images" path="Pictures/" />
+    <external-files-path name="external_files" path="./" />
+    <external-path name="external_files" path="." />
+    <external-path name="external" path="." />
+    <cache-path name="share_cache" path="share/" />
+    <cache-path name="cache_root" path="." />
+    <external-cache-path name="ext_cache" path="." />
+</paths>

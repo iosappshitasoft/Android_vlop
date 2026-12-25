@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Figma Rewards summary: purple gradient fill + 2px purple gradient border -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Border (gradient) -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="#A83CC4"
+                android:endColor="#6B2F6C"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Fill (gradient), inset by the 2dp border width -->
+    <item
+        android:left="2dp"
+        android:top="2dp"
+        android:right="2dp"
+        android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="18dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="#591F5B"
+                android:endColor="#180C22"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

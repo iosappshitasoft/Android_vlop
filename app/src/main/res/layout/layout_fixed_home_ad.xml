@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/newadlayout"
+    android:layout_width="match_parent"
+    android:layout_height="35dp"
+    android:background="@drawable/bg_sample"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:visibility="gone">
+
+    <TextView
+        android:id="@+id/marqueeText"
+        style="@style/OutfitRegularForHeadingLiteWhiteSize10"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:background="@android:color/transparent"
+        android:ellipsize="marquee"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:padding="5dp"
+        android:paddingHorizontal="6dp"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:text="Ad Ad Ad Ad Ad Ad Ad Ad Ad"
+        android:textAlignment="viewStart"
+        android:textFontWeight="400"
+        android:textSize="15sp" />
+
+</LinearLayout>

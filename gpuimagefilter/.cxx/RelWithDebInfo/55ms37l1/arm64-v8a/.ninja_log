@@ -1,0 +1,9 @@
+# ninja log v5
+1	869	1792753373868443705	CMakeFiles/yuv-decoder.dir/yuv-decoder.c.o	fb2082445749f32d
+871	1112	1792753374133087826	/Users/hts-mac/Documents/Arun projects/android_alhawanajd/gpuimagefilter/build/intermediates/cxx/RelWithDebInfo/55ms37l1/obj/arm64-v8a/libyuv-decoder.so	bbc8b6e91f36503a
+0	41	0	clean	a23d94faaa9a1466
+0	1623	1793897241096866733	CMakeFiles/yuv-decoder.dir/yuv-decoder.c.o	fb2082445749f32d
+1623	6455	1793897245924296854	/Users/hts-mac/Documents/Arun projects/android_alhawanajd/gpuimagefilter/build/intermediates/cxx/RelWithDebInfo/55ms37l1/obj/arm64-v8a/libyuv-decoder.so	bbc8b6e91f36503a
+0	26	0	clean	a23d94faaa9a1466
+1	1429	1796310720790265439	CMakeFiles/yuv-decoder.dir/yuv-decoder.c.o	fb2082445749f32d
+1431	2159	1796310721513635460	/Users/hts-mac/Documents/Arun projects/android_alhawanajd/gpuimagefilter/build/intermediates/cxx/RelWithDebInfo/55ms37l1/obj/arm64-v8a/libyuv-decoder.so	bbc8b6e91f36503a

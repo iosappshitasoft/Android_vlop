@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emoji reactions only — separate from pin layout -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/reactionEmojiLay"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center_horizontal"
+    android:background="@drawable/bg_comment_action_popup"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:paddingStart="10dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="10dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/emojiLike"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="👍"
+        android:textColor="#FF000000"
+        android:textSize="26sp" />
+
+    <TextView
+        android:id="@+id/emojiHeart"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="❤️"
+        android:textColor="#FF000000"
+        android:textSize="26sp" />
+
+    <TextView
+        android:id="@+id/emojiLaugh"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="😂"
+        android:textColor="#FF000000"
+        android:textSize="26sp" />
+
+    <TextView
+        android:id="@+id/emojiWow"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="😮"
+        android:textColor="#FF000000"
+        android:textSize="26sp" />
+
+    <TextView
+        android:id="@+id/emojiSad"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="😢"
+        android:textColor="#FF000000"
+        android:textSize="26sp" />
+
+    <TextView
+        android:id="@+id/emojiAngry"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="😡"
+        android:textColor="#FF000000"
+        android:textSize="26sp" />
+</LinearLayout>

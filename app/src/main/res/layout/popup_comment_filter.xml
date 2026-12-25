@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="220dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_comment_filter_popup"
+    android:elevation="10dp"
+    android:orientation="vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <LinearLayout
+        android:id="@+id/rowCommentFilterTop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:minHeight="44dp"
+        android:orientation="horizontal"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp">
+
+        <TextView
+            android:id="@+id/txtCommentFilterTop"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/outfit_regular"
+            android:text="@string/comment_filter_top"
+            android:textAlignment="viewStart"
+            android:textColor="#222222"
+            android:textDirection="locale"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:id="@+id/imgCommentFilterTop"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginStart="16dp"
+            android:contentDescription="@string/comment_filter_top"
+            android:src="@drawable/ic_comment_filter_check" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/rowCommentFilterNewest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:minHeight="44dp"
+        android:orientation="horizontal"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/outfit_regular"
+            android:text="@string/comment_filter_newest"
+            android:textAlignment="viewStart"
+            android:textColor="#222222"
+            android:textDirection="locale"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:id="@+id/imgCommentFilterNewest"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginStart="16dp"
+            android:contentDescription="@string/comment_filter_newest"
+            android:src="@drawable/ic_comment_filter_check"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/rowCommentFilterMedia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:minHeight="44dp"
+        android:visibility="gone"
+        android:orientation="horizontal"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/outfit_regular"
+            android:text="@string/comment_filter_media"
+            android:textAlignment="viewStart"
+            android:textColor="#222222"
+            android:textDirection="locale"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:id="@+id/imgCommentFilterMedia"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginStart="16dp"
+            android:contentDescription="@string/comment_filter_media"
+            android:src="@drawable/ic_comment_filter_check"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/rowCommentFilterCreator"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:minHeight="44dp"
+        android:orientation="horizontal"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/outfit_regular"
+            android:text="@string/comment_filter_creator"
+            android:textAlignment="viewStart"
+            android:textColor="#222222"
+            android:textDirection="locale"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:id="@+id/imgCommentFilterCreator"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginStart="16dp"
+            android:contentDescription="@string/comment_filter_creator"
+            android:src="@drawable/ic_comment_filter_check"
+            android:visibility="gone" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Round gold halo: strongest at ring edge, fades out smoothly -->
+    <item
+        android:bottom="2dp"
+        android:left="2dp"
+        android:right="2dp"
+        android:top="2dp">
+        <shape android:shape="oval">
+            <gradient
+                android:centerX="0.5"
+                android:centerY="0.5"
+                android:centerColor="#66FFD700"
+                android:endColor="#00FFD700"
+                android:gradientRadius="40%p"
+                android:startColor="#66FFD700"
+                android:type="radial" />
+        </shape>
+    </item>
+
+</layer-list>

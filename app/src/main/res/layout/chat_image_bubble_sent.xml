@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:wheel="http://schemas.android.com/tools"
+    android:id="@+id/itemLay"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
+
+    <!-- Side status (left of sent image): fail / loading / share -->
+    <FrameLayout
+        android:id="@+id/sideStatusLay"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintBottom_toBottomOf="@id/image_sent"
+        app:layout_constraintEnd_toStartOf="@id/image_sent"
+        app:layout_constraintTop_toTopOf="@id/image_sent">
+
+        <ImageView
+            android:id="@+id/ivSendFail"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:background="@drawable/circle_red_background"
+            android:padding="4dp"
+            android:src="@android:drawable/ic_dialog_alert"
+            android:visibility="gone"
+            app:tint="@color/colorWhite" />
+
+        <ProgressBar
+            android:id="@+id/sideLoader"
+            style="?android:attr/progressBarStyleSmall"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:indeterminate="true"
+            android:indeterminateTint="@color/colorWhite"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/ivShare"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_chat_side_action_circle"
+            android:padding="6dp"
+            android:src="@drawable/share_svg"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/image_sent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="72dp"
+        android:layout_marginEnd="14dp"
+        android:gravity="end"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <RelativeLayout
+            android:id="@+id/imageContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <FrameLayout
+                android:id="@+id/imageLay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@+id/chatImage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:background="@android:color/transparent"
+                    android:maxWidth="180dp"
+                    android:maxHeight="200dp"
+                    android:scaleType="centerCrop"
+                    app:riv_corner_radius="18dp"
+                    app:riv_mutate_background="true" />
+
+                <ImageView
+                    android:id="@+id/ivPlay"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_play_white"
+                    android:visibility="gone" />
+
+                <RelativeLayout
+                    android:id="@+id/uploadLay"
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:layout_gravity="center"
+                    android:backgroundTint="#80000000"
+                    android:visibility="gone">
+
+                    <ImageView
+                        android:id="@+id/btnUpload"
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/upload" />
+
+                    <com.app.external.ProgressWheel
+                        android:id="@+id/uploadProgress"
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:layout_centerInParent="true"
+                        android:visibility="gone"
+                        wheel:matProg_barColor="@color/white"
+                        wheel:matProg_barWidth="2dp"
+                        wheel:matProg_rimColor="#40FFFFFF"
+                        wheel:matProg_rimWidth="2dp" />
+                </RelativeLayout>
+            </FrameLayout>
+        </RelativeLayout>
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/userImage"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="10dp"
+            android:adjustViewBounds="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_launcher"
+            android:translationY="-15dp"
+            android:visibility="gone"
+            app:riv_corner_radius="65dp"
+            app:riv_mutate_background="true" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtChatTime"
+        style="@style/TextPrimaryLight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:layout_marginEnd="16dp"
+        android:textColor="#A8A8A8"
+        android:textSize="@dimen/text_small"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/image_sent" />
+
+    <TextView
+        android:id="@+id/txtSeen"
+        style="@style/TextPrimaryLight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:layout_marginEnd="16dp"
+        android:text="@string/chat_seen"
+        android:textColor="#A8A8A8"
+        android:textSize="11sp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtChatTime" />
+</androidx.constraintlayout.widget.ConstraintLayout>

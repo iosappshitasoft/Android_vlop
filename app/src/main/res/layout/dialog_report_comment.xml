@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Long-press comment action: Report Comment -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/reportCommentRow"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_comment_action_popup"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="16dp"
+    android:paddingTop="14dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="14dp">
+
+    <TextView
+        android:id="@+id/txtReportCommentAction"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:fontFamily="@font/outfit_medium"
+        android:text="@string/report_comment"
+        android:textColor="#222222"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/imgReportCommentAction"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:contentDescription="@string/report_comment"
+        android:src="@drawable/ic_comment_report" />
+</LinearLayout>

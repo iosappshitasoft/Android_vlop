@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_wallet"
+    android:fitsSystemWindows="true"
+    tools:context=".GiftRankActivity">
+
+    <!-- Header -->
+    <FrameLayout
+        android:id="@+id/toolbarLay"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:layout_marginTop="15dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="start|top"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/back"
+            android:padding="8dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/back"
+            android:autoMirrored="false"
+            app:tint="@color/white" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="48dp"
+            android:layout_marginEnd="48dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="4dp">
+
+            <TextView
+                android:id="@+id/txtTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/outfit_medium"
+                android:text="@string/hourly_ranking"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@font/outfit_regular"
+                android:gravity="center"
+                android:text="@string/rank_subtitle_hourly"
+                android:textColor="#CCFFFFFF"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Floating content card (tabs live INSIDE the card) -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/contentCard"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="15dp"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="40dp"
+        android:background="@drawable/bg_gift_rank_card"
+        android:clipToOutline="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbarLay">
+
+        <!-- Tabs -->
+        <LinearLayout
+            android:id="@+id/tabsLay"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/tabHourly"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="@font/outfit_medium"
+                android:gravity="center"
+                android:paddingVertical="10dp"
+                android:text="@string/rank_tab_hourly"
+                android:textColor="@color/white"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tabWeekly"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="@font/outfit_medium"
+                android:gravity="center"
+                android:paddingVertical="10dp"
+                android:text="@string/rank_tab_weekly"
+                android:textColor="#CCFFFFFF"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tabMonthly"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="@font/outfit_medium"
+                android:gravity="center"
+                android:paddingVertical="10dp"
+                android:text="@string/rank_tab_monthly"
+                android:textColor="#CCFFFFFF"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Fixed-width pill; X position set in code to center under active tab -->
+        <View
+            android:id="@+id/tabIndicator"
+            android:layout_width="48dp"
+            android:layout_height="3dp"
+            android:layout_marginTop="0dp"
+            android:background="@drawable/bg_gift_rank_tab_indicator"
+            app:layout_constraintStart_toStartOf="@id/tabsLay"
+            app:layout_constraintTop_toBottomOf="@id/tabsLay" />
+
+        <!-- Refresh timer -->
+        <LinearLayout
+            android:id="@+id/timerChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/bg_gift_rank_timer"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="7dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tabIndicator">
+
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_gift_rank_clock" />
+
+            <TextView
+                android:id="@+id/txtRefreshTimer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:fontFamily="@font/outfit_regular"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                tools:text="Refresh in: 4d 14h 35m" />
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:id="@+id/divider"
+            android:layout_width="0dp"
+            android:layout_height="0.8dp"
+            android:layout_marginHorizontal="4dp"
+            android:layout_marginTop="12dp"
+            android:background="#33A855F7"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/timerChip" />
+
+        <TextView
+            android:id="@+id/txtEmptyRank"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="32dp"
+            android:fontFamily="@font/outfit_regular"
+            android:gravity="center"
+            android:textColor="#CCFFFFFF"
+            android:textSize="14sp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/divider"
+            tools:text="No gifters on the board yet. Send gifts to catch the ranking!"
+            tools:visibility="visible" />
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/rankScroll"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:clipToPadding="false"
+            android:fillViewport="true"
+            android:overScrollMode="never"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/divider">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingBottom="16dp">
+
+                <!-- Podium: 2 | 1 | 3 -->
+                <LinearLayout
+                    android:id="@+id/podiumLay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:gravity="top|center_horizontal"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="4dp">
+
+                    <!-- Rank 2 — slightly below rank 1 -->
+                    <FrameLayout
+                        android:id="@+id/rank2Lay"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="100dp"
+                        android:layout_weight="1">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|center_horizontal"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/outfit_medium"
+                            android:importantForAccessibility="no"
+                            android:text="2"
+                            android:textColor="#1AFFFFFF"
+                            android:textSize="64sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_horizontal"
+                            android:orientation="vertical"
+                            android:paddingTop="50dp"
+                            android:paddingBottom="8dp">
+
+                            <FrameLayout
+                                android:layout_width="64dp"
+                                android:layout_height="64dp"
+                                android:background="@drawable/bg_gift_rank_ring_silver"
+                                android:padding="3dp">
+
+                                <de.hdodenhof.circleimageview.CircleImageView
+                                    android:id="@+id/imgRank2"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    app:civ_border_color="#0D0D0D"
+                                    app:civ_border_width="2dp"
+                                    android:src="@drawable/default_profile_image" />
+                            </FrameLayout>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="-9dp"
+                                android:background="@drawable/bg_gift_rank_badge_silver"
+                                android:fontFamily="@font/outfit_medium"
+                                android:paddingHorizontal="9dp"
+                                android:paddingVertical="3dp"
+                                android:text="@string/rank_badge_2nd"
+                                android:textColor="#1A1A1A"
+                                android:textSize="10sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/txtRank2Name"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/outfit_medium"
+                                android:maxLines="1"
+                                android:textColor="@color/white"
+                                android:textSize="14sp"
+                                tools:text="Ashraf" />
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <ImageView
+                                    android:layout_width="12dp"
+                                    android:layout_height="12dp"
+                                    android:contentDescription="@null"
+                                    android:src="@drawable/gift_coin_logo" />
+
+                                <TextView
+                                    android:id="@+id/txtRank2Coins"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="4dp"
+                                    android:fontFamily="@font/outfit_regular"
+                                    android:textColor="#CCFFFFFF"
+                                    android:textSize="12sp"
+                                    tools:text="4.8M" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <!-- Rank 1 -->
+                    <FrameLayout
+                        android:id="@+id/rank1Lay"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.2">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|center_horizontal"
+                            android:fontFamily="@font/outfit_medium"
+                            android:importantForAccessibility="no"
+                            android:text="1"
+                            android:textColor="#1AFFFFFF"
+                            android:textSize="80sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_horizontal"
+                            android:orientation="vertical"
+                            android:paddingTop="26dp"
+                            android:paddingBottom="8dp">
+
+                            <!-- Crown + gold glow, tight to avatar -->
+                            <FrameLayout
+                                android:layout_width="56dp"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="-10dp"
+                                android:layout_marginTop="5dp"
+                                android:background="@drawable/bg_gift_rank_crown_glow"
+                                android:clipChildren="false"
+                                android:elevation="6dp">
+
+                                <ImageView
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp"
+                                    android:layout_gravity="center"
+                                    android:contentDescription="@null"
+                                    android:src="@drawable/ic_gift_rank_crown" />
+                            </FrameLayout>
+
+                            <!-- Stronger rounded gold shadow behind ring -->
+                            <FrameLayout
+                                android:layout_width="156dp"
+                                android:layout_height="156dp"
+                                android:layout_marginTop="-25dp"
+                                android:background="@drawable/bg_gift_rank_glow_gold"
+                                android:clipChildren="false"
+                                android:clipToPadding="false">
+
+                                <FrameLayout
+                                    android:layout_width="90dp"
+                                    android:layout_height="90dp"
+                                    android:layout_gravity="center"
+                                    android:background="@drawable/bg_gift_rank_ring_gold"
+                                    android:padding="3dp">
+
+                                    <de.hdodenhof.circleimageview.CircleImageView
+                                        android:id="@+id/imgRank1"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:src="@drawable/default_profile_image"
+                                        app:civ_border_color="#0D0D0D"
+                                        app:civ_border_width="3dp" />
+                                </FrameLayout>
+                            </FrameLayout>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="-44dp"
+                                android:background="@drawable/bg_gift_rank_badge_gold"
+                                android:fontFamily="@font/outfit_medium"
+                                android:paddingHorizontal="11dp"
+                                android:paddingVertical="3dp"
+                                android:text="@string/rank_badge_1st"
+                                android:textColor="#1A1A1A"
+                                android:textSize="11sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/txtRank1Name"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/outfit_medium"
+                                android:maxLines="1"
+                                android:textColor="@color/white"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                tools:text="Riyana" />
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <ImageView
+                                    android:layout_width="14dp"
+                                    android:layout_height="14dp"
+                                    android:contentDescription="@null"
+                                    android:src="@drawable/gift_coin_logo" />
+
+                                <TextView
+                                    android:id="@+id/txtRank1Coins"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="4dp"
+                                    android:fontFamily="@font/outfit_medium"
+                                    android:textColor="#F5C518"
+                                    android:textSize="14sp"
+                                    tools:text="8.2M" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <!-- Rank 3 — slightly below rank 1 -->
+                    <FrameLayout
+                        android:id="@+id/rank3Lay"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="100dp"
+                        android:layout_weight="1">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|center_horizontal"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/outfit_medium"
+                            android:importantForAccessibility="no"
+                            android:text="3"
+                            android:textColor="#1AFFFFFF"
+                            android:textSize="64sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_horizontal"
+                            android:orientation="vertical"
+                            android:paddingTop="50dp"
+                            android:paddingBottom="8dp">
+
+                            <FrameLayout
+                                android:layout_width="64dp"
+                                android:layout_height="64dp"
+                                android:background="@drawable/bg_gift_rank_ring_bronze"
+                                android:padding="3dp">
+
+                                <de.hdodenhof.circleimageview.CircleImageView
+                                    android:id="@+id/imgRank3"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    app:civ_border_color="#0D0D0D"
+                                    app:civ_border_width="2dp"
+                                    android:src="@drawable/default_profile_image" />
+                            </FrameLayout>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="-9dp"
+                                android:background="@drawable/bg_gift_rank_badge_bronze"
+                                android:fontFamily="@font/outfit_medium"
+                                android:paddingHorizontal="9dp"
+                                android:paddingVertical="3dp"
+                                android:text="@string/rank_badge_3rd"
+                                android:textColor="#1A1A1A"
+                                android:textSize="10sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/txtRank3Name"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/outfit_medium"
+                                android:maxLines="1"
+                                android:textColor="@color/white"
+                                android:textSize="14sp"
+                                tools:text="Zubair" />
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <ImageView
+                                    android:layout_width="12dp"
+                                    android:layout_height="12dp"
+                                    android:contentDescription="@null"
+                                    android:src="@drawable/gift_coin_logo" />
+
+                                <TextView
+                                    android:id="@+id/txtRank3Coins"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="4dp"
+                                    android:fontFamily="@font/outfit_regular"
+                                    android:textColor="#CCFFFFFF"
+                                    android:textSize="12sp"
+                                    tools:text="3.1M" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </FrameLayout>
+                </LinearLayout>
+
+                <!-- List from rank 4+ -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvRankList"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="25dp"
+                    android:nestedScrollingEnabled="false"
+                    android:overScrollMode="never"
+                    android:paddingHorizontal="8dp"
+                    tools:itemCount="3"
+                    tools:listitem="@layout/item_gift_rank" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:indeterminateTint="@color/colorPrimary"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

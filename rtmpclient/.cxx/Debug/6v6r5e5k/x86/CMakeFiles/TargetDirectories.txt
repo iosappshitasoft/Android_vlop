@@ -1,0 +1,3 @@
+/Users/hts-admin/Downloads/android_alhawanajd/rtmpclient/.cxx/Debug/6v6r5e5k/x86/CMakeFiles/rtmp-jni.dir
+/Users/hts-admin/Downloads/android_alhawanajd/rtmpclient/.cxx/Debug/6v6r5e5k/x86/CMakeFiles/edit_cache.dir
+/Users/hts-admin/Downloads/android_alhawanajd/rtmpclient/.cxx/Debug/6v6r5e5k/x86/CMakeFiles/rebuild_cache.dir
